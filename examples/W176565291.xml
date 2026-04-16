@@ -1,0 +1,2069 @@
+<?xml version="1.0" encoding="UTF-8"?><html><body><tei xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemalocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd">
+<teiheader xml:lang="en">
+<filedesc>
+<titlestmt>
+<title level="a" type="main">CURRENT RESEARCH TRENDS IN MOUNTAIN BIODIVERSITY IN NW EUROPE</title>
+</titlestmt>
+<publicationstmt>
+<publisher></publisher>
+<availability status="unknown"><licence></licence></availability>
+</publicationstmt>
+<sourcedesc>
+<biblstruct>
+<analytic>
+<author>
+<persname><forename type="first">Risto</forename><forename type="middle">A</forename><surname>Vàisànen</surname></persname>
+<affiliation key="aff0">
+<note type="raw_affiliation">Zoological Museum, Finnish Museum of Natural History, P.O. Box 17 (P. Rautatiekatu 13), FIN-00014 University of Helsinki, Finland</note>
+<orgname type="department">Zoological Museum</orgname>
+<orgname key="instit1" type="institution">Finnish Museum of Natural History</orgname>
+<orgname key="instit2" type="institution">University of Helsinki</orgname>
+<address>
+<postbox>P.O. Box 17 (P. Rautatiekatu 13)</postbox>
+<postcode>FIN-00014</postcode>
+<country key="FI">Finland</country>
+</address>
+</affiliation>
+<affiliation key="aff1">
+<note type="raw_affiliation">pirineos.revistas.csic.</note>
+<orgname type="institution">pirineos.revistas.csic</orgname>
+</affiliation>
+</author>
+<title level="a" type="main">CURRENT RESEARCH TRENDS IN MOUNTAIN BIODIVERSITY IN NW EUROPE</title>
+</analytic>
+<monogr>
+<imprint>
+<date></date>
+</imprint>
+</monogr>
+<idno type="MD5">B919FE147D2462C3A7C5A6D80CBE3A47</idno>
+</biblstruct>
+</sourcedesc>
+</filedesc>
+<encodingdesc>
+<appinfo>
+<application ident="GROBID" version="0.7.3" when="2023-09-27T06:57+0000">
+<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+<ref target="https://github.com/kermitt2/grobid"></ref>
+</application>
+</appinfo>
+</encodingdesc>
+<profiledesc>
+<textclass>
+<keywords>Mountain biodiversity, research topics. Northwestern Europe</keywords>
+</textclass>
+<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Focusing on four themes in relation to biodiversity (vegetation science, keystone grazers, long-term studies and protected areas), a synthesis of current research in the mountain areas of Fennoscandia, Iceland and Scotland is presented.</s><s>Recent relevant advances in vegetation science include classifications of mountain habitats which together with species distribution maps offer new possibilities for analysis.</s><s>Generalisations emerging from comparisons of the ecology and ecophysiology of plants between different mountain areas are greatly needed.</s><s>Further studies on the ecological impacts of keystone grazers are urgently required because of the alarming rate of degradation of montane habitats.</s><s>The topics highlighted from northern Fennoscandia include (i) the effect of overgrazing by reindeer on the cover of folióse lichens and on the regeneration of mountain birch, (ii) the ecological interactions between the autumnal moth and mountain birch, and (Hi) the effect of rodents on vegetation.</s><s>Long-term studies of slow processes to capture rare but important events are needed to better understand the functioning of mountain ecosystems.</s><s>Examples of such studies are presented for (i) the moss</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">Racomitrium lanuginosum as an indicator of airborne nitrogen pollution, (ii) research based on cyclic oscillations of vole numbers, and (Hi) the application of breeding birds in environmental assessment. The conservation of appropriate areas is important for mountain biodiversity. Mountain habitats have been protected<p><s>extensively in northern Europe.</s><s>The evaluation of how representative the existing areas are and how to use them for research need international co-ordination.</s></p><p><s>RÉSUMÉ.-On présente une synthèse de la recherche actuelle dans les régions de montagne de la Scandinavie, l'Islande et l'Ecosse, centrée sur quatre sujets autour de la biodiversité (science de la végétation, herbivores principaux, études à long terme et zones protégées).</s><s>Les résultats récents d'importance en science de la végétation portent sur la classification des habitats de montagne, qui, avec les cartes de répartition des espèces, offrent des nouvelles possibilités pour l'analyse.</s><s>On a fortement besoin de généralisations tirées de la comparaison entre l'écologie et l'écophysiologie des plantes dans différentes zones de montagne.</s><s>Il nous manque aussi</s></p></div>
+</abstract>
+</profiledesc>
+</teiheader>
+<text xml:lang="en">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>PIRINEOS 151-152 des études sur les impacts écologiques des principaux herbivores étant donné l'alarmant taux de dégradation des habitats de montagne.</s><s>Les sujets soulignés dans la Scandinavie du Nord touchent (1) l'effet du surpaturage des rennes sur la couverture des liquens foliacés et sur la régénération du bouleau nain, (2) les interactions écologiques entre la mite d'automne et ce même <ref type="bibr">bouleau, et (3)</ref> l'effet des rongeurs sur la végétation.</s><s>Il nous semble indispensable de réaliser les études à long terme sur les processus à faible vitesse; elles conduiront à saisir des événements rares mais ,w«",..,-i,.«i.M&lt;.,v-.,.™=-_,-'irnportanísrcela'pérméttra'de'lnieüx'^Wmprendrek^^ de montagne.</s><s>Des exemples de telles études sont ici présentés pour (1) la mousse Racomitrium lanuginosum comme indicateur de la pollution aérienne par l'azote, (2) la recherche basée sur les oscillations périodiques du nombre <ref type="bibr">de campagnols, et (3)</ref> l'utilisation des oiseaux nicheurs pour l'évaluation de l'environnement.</s><s>La conservation de zones appropriées est importante pour la biodiversité de la montagne.</s><s>Les habitats de montagne sont largement protégés dans l'Europe du Nord.</s><s>Cependant, l'évaluation de la représentativité des zones actuellement protégées ainsi que leur usage pour la recherche auraient besoin d'une coordination internationale.</s></p><p><s>RESUMEN.-Sintetizamos aquí las investigaciones actuales que se desarrollan en las zonas de montaña de Escandinavia, Islandia y Escocia.</s><s>Recientemente, los avances destacados en el estudio de la vegetación que clasifican los habitats de montaña, junto con los mapas de distribución de las especies, permiten nuevos enfoques científicos.</s><s>Se hace necesario comparar la ecología y la ecofisiología de las plantas entre diferentes áreas montañosas y luego extraer generalizaciones.</s><s>Igualmente resultan urgentes nuevos estudios sobre los impactos de los herbívoros principales, teniendo en cuenta la rápida degradación de los habitats de montaña.</s><s>Los temas tratados para el N de Escandinavia son (1) el efecto del sobrepastoreo de los renos en la, cobertura de los liqúenes foliáceos y en la regeneración del abedul, (2) las interacciones ecológicas entre la polilla de otoño y el abedul, y (3) el efecto de los roedores en la vegetación.</s><s>Parece indispensable desarrollar estudios a largo plazo sobre procesos lentos con el fin de aprehender fenómenos raros pero importantes y atisbar el funcionamiento de los ecosistemas de montaña.</s><s>Comentamos algunos ejemplos de tales estudios para: 1) el musgo Racomitrium lanuginosum como indicador de la contaminación del aire por nitrógeno; 2) investigaciones sobre las oscilaciones periódicas del número de topillos, y 3) aplicación de las aves nidificantes a la evaluación ambiental.</s><s>Es muy importante la conservación de determinadas áreas para la biodiversidad de la montaña.</s><s>En este sentido, cabe considerar que los habitats de montaña se han conservado ampliamente en el N de Europa.</s><s>Sin embargo, la evaluación de la representatividad de esas zonas protegidas y su consiguiente uso para la investigación necesita una coordinación internacional.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">Introduction<p><s>Some of the largest and most valuable near-pristine areas in Europe are found in Northern mountains.</s><s>According to climatic models a decrease in the biodiversity of northern mountains can be expected.</s><s>The models predict that CURRENT RESEARCH TRENDS IN MOUNTAIN BIODIVERSITY IN NW EUROPE the concentration of CO2 will double in the next 50 years and the average temperature in Nordic latitudes will rise by several degrees, probably more in winter than in summer.</s><s>For various scenarios see <ref type="bibr">S^ïiLTHUM (1995)</ref>.</s><s>Accordingly, some mountain habitats may become wooded or change to moorlands or peatlands during the next few centuries.</s><s>In the meantime, the Arctic ozone hole is predicted to reach the state that now prevails in the Antarctic <ref target="#b4" type="bibr">(AUSTIN et al., 1992)</ref>, which would expose organisms to increased UV-radiation.</s></p><p><s>Biological processes in relation to long-term atmospheric changes have been intensively studied in northern alpine and arctic environments <ref type="bibr">(HOLTEN et al, 1993;</ref><ref type="bibr">GUISAN et al, 1995;</ref><ref type="bibr">KARLSSON &amp; CALLAGHAN, 1996)</ref>.</s><s>Biological interactions are complex, however, and further difficulties arise from the uncertainty of how precipitation, growing season length, cloudiness and UV-B radiation levels will change on a regional scale <ref target="#b16" type="bibr">(CALLAGHAN &amp; JONASSON, 1995)</ref>.</s></p><p><s>The most imminent threat to biodiversity in the northern mountains is grazing pressure, which often acts in combination with other types of manmade agents deleterious to nature, including nitrogen deposition and acidification.</s><s>The complex nature of the problem is clear and some of the components will be discussed in turn.</s><s>After briefly outlining the physiography of the NW European mountains and presenting some recent results in plant community ecology and geobotany, I will concentrate on ecological interactions between major consumers and plants.</s><s>Finally, I will discuss the importance of long-term studies in understanding the functioning of northern montane ecosystems, and of the value of protected mountain areas.</s></p><p><s>The ecology of mountain and arctic tundra have much in common in the north <ref type="bibr">(WIELGOLÀSKI, 1975;</ref><ref type="bibr">1997;</ref><ref type="bibr">HOLTEN et al, 1993;</ref><ref type="bibr">CHAPÍN &amp; KÔRNER, 1995;</ref><ref type="bibr">GUISAN et al, 1995)</ref>.</s><s>Accordingly, I will also present some relevant results from low-lying areas which bear a resemblance to tundra and from some boreal forests.</s><s>The review on the ecosystems of the Caledonian Mountains <ref target="#b75" type="bibr">(SONESSON &amp; MOLAU, 1998)</ref> complements some of my themes.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">Physiography<p><s>The majority of the alpine heaths of north-western Europe is situated on the Fennoscandian ridge, where they form a patchy network of about 1800 km long and from 150 to 300 km wide, running in a NE direction (Figure <ref type="figure">1</ref>).</s><s>This ridge is divided into two parts by the mainly forested lowlands in Central Fennoscandia, but both south and north of it we find well-developed montane and alpine life zones from mountain birch Betula pubescens ssp.</s></p><p><s>PIRINEOS 151-152 Figure <ref type="figure">1</ref>.</s><s>Mountain heaths and glaciers in Iceland (including tundra habitat), the Faeroe Islands, Fennoscandia and Scotland (from <ref type="bibr">THOMPSON &amp;</ref><ref target="#b83" type="bibr">BROWN, 1992 and</ref><ref target="#b6" type="bibr">BERNES, 1993)</ref>.</s><s>czerepanovii (N.I.</s><s>Orlova) Hámet-Ahti forest to the low, middle and high alpine zones.</s><s>The predominance of birch in Fennoscandian mountain forests is caused by the combined effects of high-latitude and oceanicity.</s><s>Oceanicity decreases strongly from west to east and especially towards the central north.</s><s>Alpine and arctic elements intermingle in Fennoscandia, where the northernmost mountain areas geobotanically mostly belong to the hemiarctic zone (Figure <ref type="figure">2</ref>).</s><s>The inclusion of the Northern Kola Peninsula contributes some tundra-like elements to Fennoscandia, which, however, is separated by the White Sea from the tundra proper.</s></p><p><s>The second mountain area is in Scotland extending about 200 km from south to north and 100-150 km from west to east (Figure <ref type="figure">1</ref>).</s><s>In terms of postglacial distribution, the specialist core of the alpine fauna and flora of Fennoscandia and Scotland may represent the oldest elements in northern CURRENT RESEARCH TRENDS IN MOUNTAIN BIODIVERSITY EvJ NW EUROPE Europe which invaded the area from about 10000 years ago.</s><s>On an evolutionary time scale it is a short period, thus endemic species are few in the northern mountains <ref target="#b67" type="bibr">(RATCLIFFE &amp; THOMPSON, 1988</ref>).</s><s>The Scottish Highlands, which together with the Alps are the best studied among European mountains, are extreme in many respects.</s><s>The climate is hyperoceanic and a strong human impact has much upset the typical sequence of altitudinal zones found in other European mountains <ref target="#b83" type="bibr">(THOMPSON &amp; BROWN, 1992)</ref>.</s><s>The montane area is small, but about 8000-9000 years ago when temperatures were approximately 2 °C above present it was probably even smaller.</s><s>Thus these mountains have experienced notable bottleneck phases that have resulted in their impoverished arctic-alpine biodiversity.</s></p><p><s>The third large upland and mountain area of NW Europe is in Iceland, isolated by sea by about 1000 km from Norway and 800 km from Scotland.</s><s>Iceland is covered by a coherent collection of semi-natural or natural alpine heaths in an area of about 250 km in N-S and 350 km in E-W directions  <ref target="#b63" type="bibr">VIRTANEN, 1995)</ref>.</s></p><p><s>PIRINEOS 151-152</s></p><p><s>(Figure <ref type="figure">1</ref>).</s><s>Although many features of this volcanic, strongly glaciated and sparsely vegetated subarctic land are those of the tundra <ref target="#b86" type="bibr">(THÓRHALLSDÓTTIR, 1997)</ref>, it has still interest for a study on the biodiversity in European mountains.</s><s>Iceland has no endemic species in spite of its being an island for at least 15 million years.</s><s>It was extensively glaciated during the last Ice Age and probably received most of its biota on ice rafts and in flood debris from Fennoscandia during the earliest Holocene.</s><s>Its arcticalpine elements suffered a further impoverishment during the post-glacial climatic fluchiations <ref type="bibr">(BUCKLAND &amp; DUGMORE, 1991)</ref>.</s></p><p><s>The main arctic mountains of Europe are in Spitsbergen (Svalbard) and in the Urals.</s><s>Spitsbergen is a highland area about 700 km north of Norway.</s><s>The shore terraces of West Spitsbergen are several hundred thousand years old and have not experienced glaciation <ref target="#b56" type="bibr">(MILLER, 1982)</ref>.</s><s>Thus this archipelago has offered potential refugia for arctic plants and animals over several glacial ages and possibly during the whole Pleistocene (for discussions of the nunatak theory see <ref target="#b19" type="bibr">DAHL, 1990;</ref><ref target="#b21" type="bibr">1998 and</ref><ref target="#b8" type="bibr">BIRKS, 1993)</ref>.</s></p><p><s>The Urals <ref target="#b46" type="bibr">(IGOSHINA, 1969;</ref><ref target="#b30" type="bibr">GORCHAKOVSKY &amp; BOLSHAKOV, 1978;</ref><ref target="#b1" type="bibr">ALEKSANDROVA, 1980)</ref> are outside the scope of this review mainly because of the scarcity of recent literature in languages other than Russian.</s><s>One must stress, however, the value of the Urals in the context of European mountain biodiversity.</s><s>This 3300 km long mountain chain (Phai-Koy Mountains and Novaya Zemlya included) which is, on average, only 60-80 km wide, set deep in the Eurasian continent crosses a great variety of climatic zones from south to north.</s><s>Its southern parts are heavily affected by the clearing of mountain forests, radioactive dumping and air pollution caused by heavy industry.</s><s>However, north of latitude 60° there still exists rich and fairly pristine montane nature.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">Some recent advances in plant community ecology, geobotany and ecophysiology<p><s>Vegetation and plant biogeographical studies have provided a basic framework for understanding the biodiversity of the vast area of northern European mountains.</s><s>Studies of organism groups other than plants have traditionally used the classification units of vegetation science as reference points.</s><s>Recent biogeographical classifications including an overview of earlier literature are available for Fennoscandia <ref target="#b33" type="bibr">(HAAPASAARI, 1988;</ref><ref target="#b63" type="bibr">OKSANEN &amp; VIRTANEN, 1995</ref><ref type="bibr">), Scotland (BROWN et al, 1993a</ref><ref type="bibr">, b), Iceland (GUNNLAUGSDÓTTIR, 1985;</ref><ref target="#b9" type="bibr">BJARNASON, 1991)</ref> and Spitsbergen <ref target="#b92" type="bibr">(VIRTANEN &amp; EUROLA, 1997)</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">CURRENT RESEARCH TRENDS IN MOUNTAEsf BIODIVERSITY IN NW EUROPE<p><s>The classifications of north Fennoscandian mountain heaths <ref target="#b63" type="bibr">(OKSANEN &amp; VIRTANEN, 1995)</ref> and Scottish upland sites <ref type="bibr">(BROWN et al, 1993a)</ref> have covered the most important elements in their areas and extracted much new information from existing data sets.</s><s>The plant communities appear to be differentiated in relation to edaphic factors in the mountains of northern Fennoscandia as opposed to the arctic Spitsbergen, where the distribution of communities mainly reflects climatic differences among the three regions (inner fjord, W-SW coast and Dryas).studied</s><s>by <ref target="#b92" type="bibr">VIRTANEN &amp; EUROLA (1997)</ref>.</s><s>In Scotland the biogeographical patterns of upland plant assemblages have been explained by three factors: oceanity (indicating temperature range), precipitation and altitude, with relatively minor influence by geology <ref type="bibr">(BROWN et al., 1993b)</ref>.</s></p><p><s>Generalisations emerging from analyses at a broad geographical scale such as the recent comparison of the vegetation among Spitsbergen, Fennoscandia and the Alps by <ref target="#b63" type="bibr">OKSANEN &amp; VIRTANEN (1995)</ref> are of particular value.</s><s>In an analysis of the distribution of different plant morphological characters, they found that over the whole of Fennoscandia, montane vegetation at the highest elevations was more similar to the vegetation of polar deserts than to the vegetation of high alpine habitats in the Alps.</s><s><ref target="#b40" type="bibr">HAVSTRÔM et al (1993)</ref> have shown that the growth of a typical representative of the arctic flora, the dwarf-shrub Cassiope tetragona (L.) L. Don reacted differently to manipulations of nutrients, temperature and shade in Spitsbergen compared with low and high subarctic sites in Fennoscandia.</s><s>Competition for nutrients and light were the main limiting factors for growth near the low altitude distribution limit.</s><s>Temperature was the main limiting factor in the northern parts of its range, and at high altitudes in the southern parts of its range.</s><s>Thus the species may be expected to respond in different ways to future climatic change in various parts of its range.</s><s><ref target="#b49" type="bibr">JONASSON (1995)</ref> has elucidated the ecophysiological factors that account for some of the differences between Fennoscandian mountains and the Alps with regard to elevation, atmospheric partial CO2 pressure, amount of UV-radiation, diurnal light conditions and the contrast between day and night temperatures.</s><s>Biogeographical, physiological and ecological differences between arctic and alpine environments and their relevance to invertebrates, which with the exception of butterflies and spiders belong to taxa largely neglected in montane research, have recently been discussed by <ref target="#b37" type="bibr">HASLETT (1995)</ref>.</s></p><p><s>In modelling the distribution of mountain species in relation to climatic information from 456 meteorological stations in Norway, S^ïiTERSDAL &amp; BIRKS (1997) have opened interesting possibilities for the analysis of species distribution data.</s><s>A logistic regression analysis of the distribution of 107 PIRINEOS 151-152 vascular plants and their biological properties revealed, for example, that most species tolerated a surprisingly broad amplitude of mean July and January temperatures.</s><s>Thus the increase of temperature itself may not have a dramatic effect on the majority of common alpine species.</s><s>Instead, the habitat specialists with a small geographic range will be the most vulnerable.</s></p><p><s>On the other hand, alpine plants are sensitive to competition by species from lower altitudes and of more temperate latitudes.</s><s>Future climatic warming has been predicted to cause the, advancement of the latter group northwards and uphill so that the total increase in species richness would be greatest in alpine/boreal regions in Fennoscandia <ref type="bibr">(S^iTERSDAL et al, 1998)</ref>.</s><s>Northern and alpine species would lose out in this process.</s><s>For example, the distribution of a typical arctic-alpine plant Silène acaulis (L.) Jacq.</s><s>has been simulated to decline notably in Europe <ref target="#b45" type="bibr">(HUNTLEY et al., 1995)</ref>.</s></p><p><s>Based on comparisons between the maximum summer temperatures and the distribution of plant species, DAHL (1998) has defined the arctic and the alpine elements among north European plants.</s><s>The latter group of species being composed of high, mid and low sub-elements.</s><s>The hypothesis that overheating on hot summer days (protein coagulation at lethal temperatures between 43 °C and 53 °C) would cause the death of plants has been tested and proposed as the most important ecophysiological mechanism responsible for these groups <ref target="#b18" type="bibr">(DAHL, 1951;</ref><ref target="#b20" type="bibr">1992;</ref><ref target="#b21" type="bibr">1998)</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">The effects of grazing on mountain biodiversity<p><s>Grazing by reindeer Rangifer tarandus L., sheep, goat and microtine rodents (voles and lemmings).</s><s>are of primary importance in influencing vegetation in alpine and oroarctic areas in Fennoscandia.</s><s>It is evident that natural grazing pressure has always been high in the northern mountains and has contributed to their species richness by disrupting uniform carpets of competitively superior plant species <ref target="#b63" type="bibr">(OKSANEN &amp; VIRTANEN, 1995;</ref><ref type="bibr">OKSANEN.ei al., 1995)</ref>.</s><s>Moderate grazing and trampling by semi-domestic reindeer, for example, seems to be mainly positive in nutrient-rich mountain areas, and probably helps the rarities of the Fennoscandian mountain flora persist.</s><s>In the barren mountains, if stocking density is low and the rotation between summer and winter pastures is well organised damage to the vegetation is low.</s></p><p><s>On the other hand, degradation due to trampling has reached high levels in the continental lichen-dominated highlands, where large reindeer herds are kept during the summer.</s><s>In Iceland at the time of settlement, 1100 years ago, the overall vegetation cover was about 65% <ref target="#b3" type="bibr">(ARNALDS, 1987)</ref>.</s></p><p><s>Overgrazing by sheep has facilitated erosion by wind and water of the fragile volcanic soils and half the once vegetated area has been changed into a subarctic desert <ref type="bibr">(DUGMORE &amp; BUCKLAND, 1991;</ref><ref target="#b6" type="bibr">BERNES, 1993;</ref><ref type="bibr">1996)</ref>.</s><s>Grazing still persists and increasing tourist traffic by cross-terrain vehicles and horses are also contributing to serious erosion of the soil.</s><s>The mountains of Scotland have experienced a change in their vegetation due to intensive grazing by sheep and locally trampling and browsing by large herds of red deer {Cervus elaphus L.) are problematic, as is the spread of footpaths and other recreational traffic <ref target="#b83" type="bibr">(THOMPSON &amp; BROWN, 1992;</ref><ref target="#b74" type="bibr">SCOTTISH NATURAL HERITAGE, 1995;</ref><ref target="#b28" type="bibr">GORDON et a/., 1998;</ref><ref target="#b84" type="bibr">THOMPSON &amp; HORSFIELD, 1997)</ref>.</s></p><p><s>Environmental effects of overgrazing were found to be important in a project that studied pollution around <ref type="bibr">Monchegorsk in 1990</ref><ref target="#b5" type="bibr">-1994</ref><ref type="bibr">(TIKKANEN &amp; NIEMELÀ, 1995)</ref>.</s><s>Although most of the research was made in northern boreal forest, its results on vegetation changes in the field and ground layers and in soil microbiology are relevant to considering the effects of grazing and pollution on mountain biodiversity.</s></p><p><s>The environs of Nickel and Monchegorsk in the Kola Peninsula, bordering the Fennoscandian mountains in the NE, is one of the eight most seriously polluted areas of the former Soviet Union.</s><s>Nickel and copper smelters hâve been operating there since 1939 and polluted an area of about 10 000 km^, the largest of this kind in northern Europe.</s><s>In the environs of Monchegorsk pollution (SO2, dust.</s><s>Ni and Cu) had destroyed the undergrowth in the boreal forest and initiated erosion within a radius of about 10 km from the source of emissions.</s><s>Only remnants of dwarf-shrubs, Deschampsia flexuosa, (L.) Trin.</s><s>and certain tolerant lichens were left of the original vegetation and tolerant crustose lichens such as Trapeliopsis granulosa (Hoffm.)</s><s>Lumbsch, Placynthiella oligotropa (J.R. Laundon) Coppins &amp; P..James and P. uliginosa (Schrad.)</s><s>Coppins &amp; P James have increased <ref type="bibr">(VÀRE &amp; OHTONEN, 1995)</ref>.</s><s>The effect of pollution could be observed within a radius of about 40-km from Monchegorsk.</s><s>The Monchegorsk mountains are within that radius and some of the abruptness of pollution impacts on the vegetation could partly be explained by the sheltering effects of the mountains in more westerly areas.</s><s>Outside the polluted range in the absence of grazing by reindeer uniform carpets of the reindeer lichen {Cladonia stellaris (Opiz) Pouzar &amp; Vêzda) dominated (65% cover; mosses and dwarf-shrubs covered the rest).</s><s>This was in sharp contrast with that across the Finnish border where heavy overgrazing by reindeer had caused a patchy ground cover with c. 30% bare ground and dwarf-shrub and mainly bryophytes dominated <ref target="#b59" type="bibr">(OKSANEN, 1995;</ref><ref type="bibr">VÀRE et al, 1995)</ref>.</s></p><p><s>A comparison among grazed sites, ungrazed exclosures established 30 to 50 years ago and the heavily polluted sites around Monchegorsk has shown PIRINEOS 151-152 that soil microbial activity was similar between the grazed and the polluted sites <ref target="#b59" type="bibr">(OKSANEN, 1995)</ref>.</s><s>It has been concluded that on the grazed sites the decomposition of detritus had decreased and energy flow through the ecosystem had been disturbed.</s><s>The absence of a Cladonia carpet had accentuated variations in humidity and temperature and the buffering capacity of the vegetation against air pollutants had decreased.</s></p><p><s>Large herds of reindeer are kept to make the cost of supplementary winterfeeding and the heavy machinery used in modem husbandry economical.</s><s><ref target="#b41" type="bibr">HELLE (1989)</ref> has estimated that in the southernmost parts of its range in Finnish Lapland there may be ten times too many reindeer in relation to the carrying capacity of the vegetation.</s><s>Because of the supplementary feeding of hay in wintertime density-dependent limitation (available amount of lichen during the winter) no longer applies <ref target="#b53" type="bibr">(KUMPULA et al, 1998)</ref>.</s><s>In earlier decades reindeer numbers coUapsed in hard winters, when ice layers in the snow made the digging of lichens impossible for the reindeer.</s></p><p><s>Overgrazing and trampling effects are not so heavy in mountains, but reliable estimates of stocking densities are lacking.</s><s>Before the national borders were drawn the reindeer moved seasonally between inland winter and coastal summer ranges <ref type="bibr">(OKSANEN et al., 1995)</ref>.</s><s>Access to the Norwegian coastal areas has gradually become impossible for the Mountain Lapps of Sweden from 1751 and of Finland from 1852.</s><s>Since then serious local overgrazing incidences by reindeer have been observed in the continental mountains.</s><s>The only realistic sustainable alternative to solve the problem is to decrease reindeer numbers.</s></p><p><s>Species-poor northern montane ecosystems fluctuate strongly and the role of keystone species is important for their functioning.</s><s>The model in Figure <ref target="#fig_0" type="figure">3</ref> is based largely on studies made around Abisko in Swedish Lapland, where the impact of the reindeer is small <ref target="#b25" type="bibr">(EMANUELSSON, 1987)</ref>.</s><s>Several of the keystone grazers belong to arvicoline rodents.</s><s>The dominant consumer is the grey-sided vole {Clethrionomys rufocanus Sundevall), which by periodically reducing the dwarf-shrub cover during winter influences their interspecific interactions <ref target="#b24" type="bibr">(EMANUELSSON, 1984)</ref>.</s><s>In chionophilous sites of Fennoscandian mountains the Norwegian lemming {Lemmus ¡emmus L.) has an even stronger impact (not shown in Figure <ref target="#fig_0" type="figure">3</ref>) by periodically removing mosses.</s><s>In the absence of lemmings the increasing moss layer would virtually eliminate vascular plants from snow-bed sites <ref target="#b76" type="bibr">(SÔYRINKI, 1939;</ref><ref target="#b57" type="bibr">MOEN et al, 1993)</ref>.</s><s>During mass outbreaks, which occur at intervals just over 30 years in northern Fennoscandia <ref target="#b43" type="bibr">(HENTTONEN &amp; KAIKUSALO, 1993)</ref>, lemmings have a drastic impact on large tracts of alpine vegetation and they also affect boreal forests.</s></p><p><s>Although over 55 insect species feed on leaves of the mountain birch <ref target="#b53" type="bibr">(KOPONEN, 1983)</ref>, two outbreaking geometrid moths can have an especially CURRENT RESEARCH TRENDS EM MOUNTAIN BIODIVERSITY IN NW EUROPE large impact.</s><s>In coastal areas the winter moth {Operophtera brumata L.) while in inland areas the autumnal moth (Epirrita autumnata Borkhausen) are important (Figure <ref target="#fig_0" type="figure">3</ref>).</s><s>Although the latter is a holarctic polyphagous species, outbreaks have been noticed only in the mountain birch forests of NW Europe, where they occur at about 10-year intervals <ref target="#b80" type="bibr">(TENOW, 1972;</ref><ref target="#b93" type="bibr">1975;</ref><ref type="bibr">HAUKIOJAei fl/., 1988;</ref><ref target="#b68" type="bibr">RUOHOMÀKI, 1991;</ref><ref target="#b13" type="bibr">BYLUND, 1995)</ref>.</s><s>For example in 1964-1966 the larvae defoliated about 5000 km^ of birch forests in Finnish Lapland, of which about 1500 km^ did not recover and now forms new alpine heath <ref target="#b51" type="bibr">(KALLIO &amp; LEHTONEN, 1975)</ref>.</s></p><p><s>Generally mountain birch regenerates effectively from seeds or from sprouts of basal dormant buds.</s><s>Newly emerged leaves of the mountain birch are a preferred food for grazers <ref target="#b38" type="bibr">(HAUKIOJA et al, 1985)</ref>.</s><s>Reindeer grazing is an especially important limiting ecological factor in the regeneration of mountain birch in Finnish Lapland at present <ref target="#b55" type="bibr">(LEHTONEN &amp; HEIKKINEN, 1995)</ref>.</s><s>The situation is different around Abisko, because reindeer numbers are lower there.</s><s>After defoliation the trees rejuvenate there from basal sprouts and a mosaic of stands of different age-structure is generated <ref target="#b13" type="bibr">(BYLUND, 1995)</ref>.</s><s>Although several herbivorous insects have been found to benefit from moderate air pollution, it has not been shown to stimulate the ability of the autumnal moth to attack the mountain birch <ref target="#b69" type="bibr">(RUOHOMÀKI et al, 1996)</ref>.</s><s><ref type="bibr">, 1985)</ref>.</s></p><p><s>PIRINEOS <ref type="bibr">[151]</ref><ref type="bibr">[152]</ref> Relationships between the mountain birch and its consumers are now understood fairly well in northern mountains (Figure <ref type="figure">4</ref>), but the same does not apply to interactions between plants and their grazers in general.</s><s>Future studies could, for example, analyse the grazing effects in mountains from satellite information <ref target="#b53" type="bibr">(KUMPULA et al. 1998)</ref></s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">Abiotic factors<p><s>Figure <ref type="figure">4</ref>. Some interactions and abiotic perturbations in the mountain birch-foHvore system at Abisko, Swedish Lapland.</s><s>Extreme winter cold kills the eggs of Epirrita; arrows from reindeer to insects indicate unintentional «prédation» in the sprout stratum.</s><s><ref type="bibr">(From TENOW, 1996)</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">The value of long-term studies on mountain biodiversity<p><s>Our ability to predict trends on the basis of pure biological theory is very limited.</s><s>Long-term studies of biodiversity are needed to collect data on slow processes, which are often cumulative and non-linear, and to observe rare but important, often unexpected events.</s><s>Surveillance will detect trends and events, however, their understanding often requires more detailed studies.</s><s>I will present in this section some results of long-term studies of biodiversity in the northern mountains, using a moss species, voles and birds as examples.</s></p><p><s>In the primary succession on the lava fields of Iceland, the most characteristic plant is the moss Racomitrium lanuginosum (Hedw.)</s><s>Brid., which covers vast areas by forming carpets up to 30-40 cm thick <ref target="#b9" type="bibr">(BJARNASON, 1991)</ref>.</s><s>This moss is also common but grows smaller on rocks elsewhere in the northern mountains and is most prominent in oceanic montane heaths and on drier parts of ombrotrophic mires.</s><s>The Racomitrium lanuginosum -Carex bigelowii community is the most extensive near-natural alpine plant community in Scotland <ref target="#b83" type="bibr">(THOMPSON &amp; BROWN, 1992)</ref>.</s></p><p><s>Racomitrium is an important indicator of the emission and deposition of nitrogen compounds.</s><s>These emissions are a potentially acute environmental threat for montane ecosystems, which consist of species adapted to low nitrogen supply <ref target="#b5" type="bibr">(BADDELEY et al, 1994)</ref>.</s><s>Particularly worrying in this respect is that although levels of SO2, another serious air pollutant have fallen, No^ emissions are still rising.</s><s>In Britain, monitoring of montane Racomitrium heaths has revealed their deterioration during the last 50 years <ref target="#b66" type="bibr">(RATCLIFFE, 1977;</ref><ref target="#b67" type="bibr">RATCLIFFE &amp; THOMPSON, 1988;</ref><ref target="#b5" type="bibr">BADDELEY et al, 1994)</ref>, which is considered to be one of the more serious conservation issues in the British uplands <ref target="#b83" type="bibr">(THOMPSON &amp; BROWN, 1992;</ref><ref target="#b84" type="bibr">THOMPSON &amp; HORSFIELD, 1997)</ref>.</s><s>The increase in nitrogen contents of the moss has been strongest near urban centres, which supply the major proportion of airborne nitrogen oxides (Figure <ref type="figure">5</ref>).</s><s>Transplant studies between sites representing different levels of pollution and their comparisons with historical Racomitrium samples from herbaria were used to document the importance of atmospheric deposition in the enrichment of nitrogen to the moss (BADDELEY eifl/., 1994).</s></p><p><s>In Fennoscandia, the oscillations of vole numbers are an important phenomenon for population ecology and have consequences for vegetation dynamics.</s><s>Annual variation in rodent numbers has been followed at several field stations over Fermoscandia <ref type="bibr">(STENSETH &amp; IMS, 1993;</ref><ref type="bibr">HENTTONEN &amp; HANSKI, 1999)</ref>.</s><s>The longest series comes from Kilpisjarvi in Finnish Lapland (Figure <ref type="figure">6</ref>), where the voles of the genera Clethrionomys and Microtus oscillate with a periodicity of 4 to 5 years.</s></p><p><s>Explanations for these fluctuations have long been sought extensively.</s><s>A common view nowadays is that these cycles are generated in a strongly seasonal environment, where deep and tight snow cover effectively isolates wintering microtines from their generalist predators.</s><s>Seasonality directs the rapid reproduction of the voles to summer season, when food is abundant.</s><s>In these circumstances delayed density dependent prédation by specialist predators acts as a destabilising force.</s><s>The mathematical models offered by the study groups of <ref target="#b35" type="bibr">Hanski (HANSKI et al, 1991;</ref><ref type="bibr">1993)</ref> and <ref target="#b60" type="bibr">Oksanen (OKSANEN, 1990;</ref><ref target="#b62" type="bibr">OKSANEN &amp; OKSANEN, 1992)</ref>  Figtire 5. Nitrogen concentration (mg g' d. w.) in Racomitrium lanuginosum from mountain suxnmit sites in NW Britain <ref type="bibr">(from BADDELEY et al., 1994)</ref>.</s></p><p><s>When the voles are taken as two «species», Clethrionomys (bank vole) and Microtus (field vole), a predator-prey model parameterised for voles and predatory weasels Mustela erminea L. and M. nivalis L. explains the cyclic patterns of vole numbers <ref target="#b36" type="bibr">(HANSKI et al, 1993;</ref><ref target="#b34" type="bibr">HANSKI &amp; HENTTONEN, 1996;</ref><ref type="bibr">HENTTONEN &amp; HANSKI, 1999</ref>).</s><s>Hanski's model matches the occurrence of small rodent peaks from the year 1871 onwards in Norway <ref type="bibr">(STEENeifl/., 1990)</ref>.</s></p><p><s>During most of the years the dynamics appeared distinctly cyclic, with the exception of about 20 years at the beginning of the 20th century, when the cyclic pattern temporarily disappeared.</s><s>A probable explanation for this may be the dynamics of multi-species predator-prey assemblages.</s><s>The disappearance of cycles represents a special chaotic case, when numbers of either one or the other vole «species» have a long-term low.</s></p><p><s>A study in Finnish Lapland which has followed vole numbers since the early 1980s found that a large reduction in the number of the most numerous species of the field voles {Microtus agrestis L.) caused the bank voles to become more abundant.</s><s>They also became distinctly more stable i.e. the multiannual cycles disappeared (Figure <ref type="figure">6</ref>) <ref target="#b34" type="bibr">(HANSKI &amp; HENTTONEN, 1996)</ref>.</s><s>Long-term rodent dynamics in northern Fennoscandia at Küpisjárvi (pooled density of five vole species, with the grey-sided vole dominating at 60-90% in most years).</s><s>Open symbols denote spring densities and fiUed symbols autumn densities (data by H. Henttonen).</s><s>One of the most characteristic features of the cycles in northern Fennoscandia is the synchronous crashes of aU ro4ent species <ref type="bibr">(HANSON &amp; HENTTONEN, 1985)</ref>.</s></p><p><s>The advantages of using [the numbers of breeding birds in environmental studies are that sampling is relatively inexpensive and it covers many, ecologically versatile species, with a well known ecology <ref target="#b88" type="bibr">(TUCKER &amp; EVANS, 1997)</ref>.</s><s>Bird data are especially efficient in reflecting broad-scale habitat changes, but difficulties easily arise due to the great mobility of birds.</s><s>In northern montane environments this factor is especially critical, because nearly all breeding bird species are migratory.</s></p><p><s>Rigorous censuses of breeding birds have been made in alpine habitats and mountain birch forest in the Luvre area in Swedish Lapland for decades <ref target="#b26" type="bibr">(ENEMAR et a/., 1984;</ref><ref target="#b79" type="bibr">SVENSSON et al., 1984)</ref>.</s><s>These studies revealed the large year to year instability of montane bird assemblages (see also <ref type="bibr">JARVINEN, 1979)</ref>, explained, in the main, by climatic reasons.</s><s>Of special value is the information on :the alarming decrease of several mountain birds that have emerged from various long-term censuses.</s><s>For example, the population of the formerly frequent shore lark {Eremophila alpestris L.) has crashed in northern Fennoscandia during the last 50 years so that the species is now endangered in Finland (&lt;10 breeding pairs) and vulnerable in Sweden (about 500 pairs) (NORDISKA <ref type="bibr">MINISTERRÂDET, 1995;</ref><ref type="bibr">AHLEN &amp; PIRINEOS 151-152 TJERNBERG, 1996;</ref><ref target="#b89" type="bibr">VÀISÀNEN et al., 1998)</ref>.</s><s>The reasons for this trend are not known.</s><s>The lesser white-fronted goose {Anser erythropus L.) is endangered due to former over-hunting, which perhaps still continues in its eastern wintering areas.</s><s>It may become extinct in the Nordic countries in the near future, despite costly attempts at saving it.</s><s>The dotterel {Charadrius morinellus L.) numbers have heavily decreased in the Finnish mountains since the 1880s and the downward trend was especially pronounced during the 1970s (Figure <ref target="#fig_2" type="figure">7</ref>).</s><s>European dotterels have obviously suffered from over-hunting and the use of pesticides in their wintering range in North Africa (review in <ref target="#b70" type="bibr">SAARI, 1995)</ref>, but may also be susceptible to grazing and prédation in breeding areas (e. g.</s><s><ref target="#b83" type="bibr">THOMPSON &amp; BROWN, 1992;</ref><ref target="#b85" type="bibr">THOMPSON &amp; WHITFIELD, 1993</ref><ref type="bibr">). 1970</ref><ref target="#b93" type="bibr">1975</ref><ref target="#b1" type="bibr">1980</ref><ref target="#b32" type="bibr">1985</ref><ref type="bibr">1990</ref><ref type="bibr">1995</ref>  on an alpine study plot of 58 hectares at Vàrriôtunturi fell, NE Finnish Lapland <ref type="bibr">(from PULLIAINEN et al, 1992 and</ref><ref target="#b70" type="bibr">SAARI, 1995;</ref><ref type="bibr">and L. SAARI, pers. comm)</ref>.</s></p><p><s>Waders are of special value in northern mountains, because of their species richness <ref type="bibr">QÀRVINEN &amp; VÀISÀNEN, 1978)</ref>.</s><s>The dotterel in Scotland has been included as an indicator of the condition of montane environments <ref target="#b85" type="bibr">(THOMPSON &amp; WHITFIELD, 1993)</ref>.</s><s>Mountain areas where the dotterel has had poor breeding during the last 30 years have been identified and changes in management are sought to reduce grazing pressure by sheep and deer in those areas.</s><s>The implications of overgrazing for dotterel are an increased frequency of trampled clutches and the transformation of its favoured mossy mountain heaths into less optimal grassy pastures.</s><s>Recently, BYRKJEDAL &amp; THOMPSON (1998) have discussed trends in the distribution and density of Eurasian golden plovers, which are susceptible to prédation and habitat change.</s><s>Some questions regarding long-term studies remain open.</s><s>What other longterm studies are going on in the northern mountains (review of monitoring methods for arctic-alpine areas in OLSEN, 1995; see also <ref type="bibr">GRONLUND &amp; MELANDER, 1995)</ref>?</s><s>Have we enough, diverse and exact data from the various mountain habitats for monitoring?</s><s>What could be the role of voluntary assistants in collecting bird (and perhaps vascular plant and lepidoptera) data?</s><s>How could the costs of data treatment and publishing of such projects be recovered?</s><s>Would funding be available for long-term monitoring of mountain biodiversity made by professionals on keystone species?</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0">The importance of protected areas for mountain biodiversity<p><s>Montane areas in the Nordic countries have been protected better than any other major biome <ref target="#b6" type="bibr">(BERNES, 1993;</ref><ref type="bibr">1996)</ref>, mainly because the protection of barren land owned by the state has been «cheap».</s><s>The network of protected mountain heaths covers relatively well the range of types and environmental variation (Figure <ref target="#fig_3" type="figure">8</ref>).</s><s>In Iceland these account for 9% (9400 km^) of the land area and in Sweden one-third (17 000 km^) of the mountain areas.</s><s>In Norway, where the majority of the Nordic mountains are situated, about 10% have been protected.</s><s>In Spitsbergen the three national parks cover 9500 km^ (15%).</s><s>In Finland mountain areas are few, but almost all have had some form of protection.</s><s>Large mountain regions, which are protected by their remoteness from roads, are in a fairly pristine state in the Nordic countries (Figure <ref target="#fig_3" type="figure">8</ref>).</s></p><p><s>There are problems facing the conservation of montane biodiversity in the northern mountains.</s><s>The status of a protected area may be overturned in favour of mining, hydro-power industry or recreation interests.</s><s>In practice, the maintenance or restoration of the natural state of the protected areas alone may be difficult to achieve.</s><s>The status of the reindeer is particularly problematic in Finland.</s><s>They can freely (over)graze and cause large disturbances in almost all protected areas.</s><s>Natural food chains with top predators cannot be formed, because the killing of predators such as the wolf {Canis lupus L.) and the wolverine (Guio guio L.) by reindeer keepers is commonplace (Figure <ref type="figure">9</ref>) and it probably happens in protected areas, also.</s></p><p><s>The reproduction rates of the arctic fox (Alopex lagopus L.) fluctuate widely with the abundance of microtines, but winter populations are also highly dependent on reindeer carcasses <ref target="#b2" type="bibr">(ANGERBJÓRN et al, 1995;</ref><ref target="#b50" type="bibr">KAIKUSALO &amp; ANGERBJÔRN, 1995)</ref>.</s><s>The arctic fox has been declining probably due to competition from the immigrating red fox (Vulpes vulpes L.) and also because  <ref type="bibr">, 1993; 1996)</ref>.</s></p><p><s>the larger predators are no longer supplying ungulate carcasses for the arctic fox (KAIKUSALO &amp; ANGERBJÔRN, 1995).</s></p><p><s>In the future use of protected areas for the study of biodiversity, we need to establish how representative they are within each European mountain area.</s><s>Furthermore, a set of minimum requirements, which the protected mountains are to fulfill, should be determined so that the original conservation objectives are met.</s><s>Finally, priorities for studies of biodiversity  <ref type="bibr">Henttonen, pers. comm.;</ref><ref type="bibr">wolverine distribution from LANDA et al, 1999;</ref><ref type="bibr"></ref> population size, I. <ref type="bibr">KOJOLA, pers. comm.)</ref>.</s></p><p><s>in each area are needed.</s><s>Although the practical details are for national authorities to work out, broad guidelines for planning a science policy of mountain conservation could be formulated by an international w^orkshop.</s></p></div><figure xml:id="fig_0" xmlns="http://www.tei-c.org/ns/1.0">Figure 3 .<label>3</label><figdesc><div><p><s>Figure 3. Model of the effect of grazing on alpine heath vegetation in Swedish Lapland.</s><s>Vegetative growth increases the cover of the dwarf shrub Empetrum nigrum ssp.</s><s>hermaphroditum (Hagerup) Bocher, folióse lichens (particularly species of Cladonia) and that of the mountain birch.</s><s>Of the major grazers, the effect of the reindeer is annually stable; it consumes folióse lichens and through trampUng increases the proportion of bare ground.</s><s>The grey-sided vole Clethrionomys rufocanus Sundevall, and other rodents reach peak density every 4 to 5 years.</s><s>Winter grazing by voles decreases the cover of Empetrum and the faster growing Vaccinium vitis-idaea L. and V. myrtillus L. ful the released space.</s><s>Larvae of the autumnal moth defoliate the mountain birch about every ten years and cause a patchy distribution of the trees.</s><s>(Modified from Figure 7 of CALLAGHAN &amp; EMANUELSSON, 1985).</s></p></div></figdesc></figure>
+<figure xml:id="fig_1" xmlns="http://www.tei-c.org/ns/1.0"><label></label><figdesc><div><p><s>Figure6.</s><s>Long-term rodent dynamics in northern Fennoscandia at Küpisjárvi (pooled density of five vole species, with the grey-sided vole dominating at 60-90% in most years).</s><s>Open symbols denote spring densities and fiUed symbols autumn densities (data by H. Henttonen).</s><s>One of the most characteristic features of the cycles in northern Fennoscandia is the synchronous crashes of aU ro4ent species(HANSON &amp; HENTTONEN, 1985).</s></p></div></figdesc></figure>
+<figure xml:id="fig_2" xmlns="http://www.tei-c.org/ns/1.0">Figure 7 .<label>7</label><figdesc><div><p><s>Figure 7. Annual totals for number of nests and broods of the dotterel, Charadrius morinellus L.on an alpine study plot of 58 hectares at Vàrriôtunturi fell, NE Finnish Lapland(from PULLIAINEN et al, 1992 and<ref target="#b70" type="bibr">SAARI, 1995;</ref> and L. SAARI, pers.</s><s>comm).</s></p></div></figdesc></figure>
+<figure xml:id="fig_3" xmlns="http://www.tei-c.org/ns/1.0">Figure 8 .<label>8</label><figdesc><div><p><s>Figure 8. Protected areas of the Fennoscandian mountains (bold borders) cover notable proportion of mountain heaths (shaded areas) in N Fennoscandia and Iceland (c/. Figure 1) (from BERNES, 1993; 1996).</s></p></div></figdesc></figure>
+<figure xml:id="fig_4" xmlns="http://www.tei-c.org/ns/1.0">148( c )Figure 9 .<label>c9</label><figdesc><div><p><s>Figure 9. Present distribution and numbers of the arctic fox (left) and the wolverine (right) inNordic countries (The arctic fox distribution from BERNES, 1993; population size H.Henttonen, pers.</s><s>comm.; wolverine distribution from LANDA et al, 1999;   population size, I. KOJOLA, pers.</s><s>comm.).</s></p></div></figdesc></figure>
+<figure type="table" xml:id="tab_1" xmlns="http://www.tei-c.org/ns/1.0"><label></label><figdesc><div><p><s>, permitting progress in several mountain areas simultaneously, apply exclosures and other types of manipulation and develop models of optimal grazing strategy in relation to biodiversity.</s></p></div></figdesc><table><row><cell>Herbivores</cell><cell></cell><cell></cell></row><row><cell></cell><cell>Reindeer</cell><cell></cell></row><row><cell>Eriocrania</cell><cell></cell><cell></cell></row><row><cell>Operophtera</cell><cell></cell><cell></cell></row><row><cell>Ep'^^'^a^ ^^</cell><cell>^</cell><cell>Pathogens</cell></row><row><cell></cell><cell></cell><cell>Birch rust</cell></row><row><cell>Low temperatures</cell><cell>"Frost" events</cell><cell></cell></row></table></figure>
+<figure type="table" xml:id="tab_2" xmlns="http://www.tei-c.org/ns/1.0"><label></label><figdesc><div><p><s>both start from this starting point, but else differ notably logistically and result in different outcomes (fluctuating vs. chaotic).</s></p></div></figdesc><table><row><cell></cell><cell>PIRINEOS 151-152</cell></row><row><cell cols="2">TISSUE NITROGEN</cell></row><row><cell cols="2">CONTENT (mg g</cell></row><row><cell>0</cell><cell>&gt;12</cell></row><row><cell cols="2">% g-12</cell></row><row><cell>•</cell><cell>6-9</cell></row><row><cell></cell><cell>&lt;9</cell></row></table></figure>
+<note place="foot" xml:id="foot_0" xmlns="http://www.tei-c.org/ns/1.0"><p><s>(c) Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc)</s></p></note>
+<note place="foot" xml:id="foot_1" xmlns="http://www.tei-c.org/ns/1.0"><p><s>(c) Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc) http://pirineos.revistas.csic.es</s></p></note>
+<back>
+<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Acknowledgments.</s><s>I am most grateful to the Nordic Council of Ministers and Claes Bernes for permission to use data published in the figures of <ref target="#b6" type="bibr">Bernes (1993;</ref> 1996), and to Risto K. Heikkinen, Heikki Henttonen, Ilpo Kojola, Arild Landa, Seppo Neuvonen, Lauri Oksanen, Erkki Pulliainen, Kai Ruohomaki, Lennart Saari, Magne Saetersdal, Olle Tenow, Des Thompson and Risto Virtanen for data or help with relevant literature.</s><s>I thank Pavel Gorbunov, Jukka Jalava and Kauri Mikkola for advice regarding the Ural mountains.</s><s>Heikki Henttonen, the late Jennifer McConnell, Laszlo Nagy, Seppo Neuvonen, Lauri Oksanen, Des Thompson, Risto Virtanen and an anonymous referee provided helpful comments on the manuscript.</s></p></div>
+</div>
+<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>//pirineos.revistas.csic.es</s><s>(c) Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc) http://pirineos.revistas.csic.es</s><s>(c) Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc) http://pirineos.revistas.csic.es</s><s>(c) Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc) http://pirineos.revistas.csic.es</s></p></div>
+</div>
+<div type="references">
+<listbibl>
+<biblstruct xml:id="b0">
+<monogr>
+<title level="m" type="main">Swedish Red Data Book of Vertebrates 1996</title>
+<editor>AHLEN, I. &amp; TJERNBERG, M.</editor>
+<imprint>
+<date type="published" when="1996">1996</date>
+<publisher>SLU</publisher>
+<biblscope unit="page">335</biblscope>
+<pubplace>Uppsala</pubplace>
+</imprint>
+</monogr>
+<note>in Swedish</note>
+<note type="raw_reference">AHLEN, I. &amp; TJERNBERG, M. (Eds.) (1996). Swedish Red Data Book of Vertebrates 1996 (in Swedish). ArtDatabanken, SLU, 335 pp., Uppsala.</note>
+</biblstruct>
+<biblstruct xml:id="b1">
+<monogr>
+<author>
+<persname><forename type="first">V</forename><forename type="middle">D</forename><surname>Aleksandrova</surname></persname>
+</author>
+<title level="m">The Arctic and Antarctic: their Division into Geohotanical Areas</title>
+<meeting><address><addrline>Cambridge</addrline></address></meeting>
+<imprint>
+<publisher>Cambridge University Press</publisher>
+<date type="published" when="1980">1980</date>
+<biblscope unit="page">247</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">ALEKSANDROVA, V.D. (1980). The Arctic and Antarctic: their Division into Geohotanical Areas. Cambridge University Press, 247 pp., Cambridge.</note>
+</biblstruct>
+<biblstruct xml:id="b2">
+<analytic>
+<title level="a" type="main">Dynamics of the arctic fox population in Sweden</title>
+<author>
+<persname><forename type="first">A</forename><surname>Angerbjórn</surname></persname>
+</author>
+<author>
+<persname><forename type="first">M</forename><surname>Tannerfeldt</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Bjárvall</surname></persname>
+</author>
+<author>
+<persname><forename type="first">M</forename><surname>Ericson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">J</forename><surname>From</surname></persname>
+</author>
+<author>
+<persname><forename type="first">E</forename><surname>Norén</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Annales Zoologici Fennici</title>
+<imprint>
+<biblscope unit="volume">32</biblscope>
+<biblscope from="55" to="68" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">ANGERBJÓRN, A., TANNERFELDT, M., BJÁRVALL, A., ERICSON, M., FROM, J. &amp; NORÉN, E. (1995). Dynamics of the arctic fox population in Sweden. Annales Zoologici Fennici, 32: 55-68.</note>
+</biblstruct>
+<biblstruct xml:id="b3">
+<analytic>
+<title level="a" type="main">Ecosystem disturbance in Iceland</title>
+<author>
+<persname><forename type="first">A</forename><surname>Arnalds</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Arctic and Alpine Research</title>
+<imprint>
+<biblscope unit="volume">19</biblscope>
+<biblscope from="508" to="513" unit="page"></biblscope>
+<date type="published" when="1987">1987</date>
+</imprint>
+</monogr>
+<note type="raw_reference">ARNALDS, A. (1987). Ecosystem disturbance in Iceland. Arctic and Alpine Research, 19: 508-513.</note>
+</biblstruct>
+<biblstruct xml:id="b4">
+<analytic>
+<title level="a" type="main">Possibihty of an Arctic ozone hole in a doubled-C02 climate</title>
+<author>
+<persname><forename type="first">J</forename><surname>Austin</surname></persname>
+</author>
+<author>
+<persname><forename type="first">N</forename><surname>Butchart</surname></persname>
+</author>
+<author>
+<persname><forename type="first">K</forename><forename type="middle">R</forename><surname>Shinen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Nature</title>
+<imprint>
+<biblscope unit="volume">360</biblscope>
+<biblscope from="221" to="225" unit="page"></biblscope>
+<date type="published" when="1992">1992</date>
+</imprint>
+</monogr>
+<note type="raw_reference">AUSTIN, J., BUTCHART, N. &amp; SHINEN, K.R (1992). Possibihty of an Arctic ozone hole in a doubled-C02 climate. Nature, 360: 221-225.</note>
+</biblstruct>
+<biblstruct xml:id="b5">
+<analytic>
+<title level="a" type="main">Regional and historical variation in the nitrogen content of Racomitrium lanuginosum in Britain in relation to atmospheric nitrogen deposition</title>
+<author>
+<persname><forename type="first">J</forename><forename type="middle">A</forename><surname>Baddeley</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">J</forename><forename type="middle">A</forename><surname>Lee</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Environmental Pollution</title>
+<imprint>
+<biblscope unit="volume">84</biblscope>
+<biblscope from="189" to="196" unit="page"></biblscope>
+<date type="published" when="1994">1994</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BADDELEY, J.A., THOMPSON, D.B.A. &amp; LEE, J.A. (1994). Regional and historical variation in the nitrogen content of Racomitrium lanuginosum in Britain in relation to atmospheric nitrogen deposition. Environmental Pollution, 84: 189-196.</note>
+</biblstruct>
+<biblstruct xml:id="b6">
+<monogr>
+<title level="m" type="main">The Nordic Environment-Present State, Trends and Threats</title>
+<author>
+<persname><forename type="first">C</forename><surname>Bernes</surname></persname>
+</author>
+<imprint>
+<date type="published" when="1993">1993. 1993</date>
+<biblscope unit="volume">12</biblscope>
+<biblscope from="1" to="211" unit="page"></biblscope>
+<pubplace>Nord</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">BERNES, C. (1993). The Nordic Environment-Present State, Trends and Threats. Nord, 1993:12: 1-211.</note>
+</biblstruct>
+<biblstruct xml:id="b7">
+<analytic>
+<title level="a" type="main">The Nordic Arctic Environment Unspoilt, Exploited</title>
+<author>
+<persname><forename type="first">C</forename><surname>Bernes</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Polluted? Nord</title>
+<imprint>
+<biblscope unit="volume">26</biblscope>
+<biblscope from="1" to="240" unit="page"></biblscope>
+<date type="published" when="1996">1996. 1996</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BERNES, C. (1996). The Nordic Arctic Environment Unspoilt, Exploited, Polluted? Nord, 1996:26: 1-240.</note>
+</biblstruct>
+<biblstruct xml:id="b8">
+<analytic>
+<title level="a" type="main">Is the hypothesis of survival on glacial nunataks necessary to explain the present-day distribution of Norwegian mountain plants?</title>
+<author>
+<persname><forename type="first">H</forename><forename type="middle">J B</forename><surname>Birks</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Phytocoenologia</title>
+<imprint>
+<biblscope unit="volume">23</biblscope>
+<biblscope from="399" to="426" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BIRKS, H.J.B. (1993). Is the hypothesis of survival on glacial nunataks necessary to explain the present-day distribution of Norwegian mountain plants? Phytocoenologia, 23: 399-426.</note>
+</biblstruct>
+<biblstruct xml:id="b9">
+<analytic>
+<title level="a" type="main">Vegetation on lava fields in the Hekla area, Iceland</title>
+<author>
+<persname><forename type="first">A</forename><forename type="middle">H</forename><surname>Bjarnason</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Phytogeographica Suecica</title>
+<imprint>
+<biblscope unit="volume">77</biblscope>
+<biblscope from="1" to="110" unit="page"></biblscope>
+<date type="published" when="1991">1991</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BJARNASON, A.H. (1991). Vegetation on lava fields in the Hekla area, Iceland. Acta Phytogeographica Suecica, 77: 1-110.</note>
+</biblstruct>
+<biblstruct xml:id="b10">
+<analytic>
+<title level="a" type="main">A new biogeographical classification of the Scottish Uplands. I. Descriptions of vegetation blocks and their spafial variation</title>
+<author>
+<persname><forename type="first">A</forename><surname>Brown</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><surname>Horsfield</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Ecology</title>
+<imprint>
+<biblscope unit="volume">81</biblscope>
+<biblscope from="207" to="230" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BROWN, A., HORSFIELD, D. &amp; THOMPSON, D.B.A. (1993a). A new biogeographical classification of the Scottish Uplands. I. Descriptions of vegetation blocks and their spafial variation. Journal of Ecology, 81: 207-230.</note>
+</biblstruct>
+<biblstruct xml:id="b11">
+<analytic>
+<title level="a" type="main">A new biogeographical classification of the Scottish Uplands. II. Vegetationenvironment relationships</title>
+<author>
+<persname><forename type="first">A</forename><surname>Brown</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><surname>Birks</surname></persname>
+</author>
+<author>
+<persname><forename type="first">B</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Ecology</title>
+<imprint>
+<biblscope unit="volume">81</biblscope>
+<biblscope from="231" to="251" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">BROWN, A., BIRKS, H.J;B. &amp; THOMPSON, D.B.A. (1993b). A new biogeographical classification of the Scottish Uplands. II. Vegetation - environment relationships. Journal of Ecology, 81: 231-251.</note>
+</biblstruct>
+<biblstruct xml:id="b12">
+<analytic>
+<title level="a" type="main">Tf this is a refugium, why are my feet so bloody cold?' The origins of the Icelandic biota in the light of recent research</title>
+<author>
+<persname><forename type="first">R</forename><surname>Buckland</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Dugmore</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Environmental Change in Iceland: Past and Present</title>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">K</forename><surname>Maizels</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">C</forename><surname>Caseldine</surname></persname>
+</editor>
+<meeting><address><addrline>Dordrect</addrline></address></meeting>
+<imprint>
+<publisher>Kluwer Academic Publishers</publisher>
+<date type="published" when="1991">1991</date>
+<biblscope from="107" to="125" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">BUCKLAND, R &amp; DUGMORE, A. (1991). Tf this is a refugium, why are my feet so bloody cold?' The origins of the Icelandic biota in the light of recent research. In: Environmental Change in Iceland: Past and Present (Eds. J.K. Maizels &amp; C. Caseldine), Kluwer Academic Publishers, pp. 107-125, Dordrect.</note>
+</biblstruct>
+<biblstruct xml:id="b13">
+<monogr>
+<title level="m" type="main">Eong-term interactions between the autumnal moth and mountain birch: the roles of resources, competitors, natural enemies, and weather</title>
+<author>
+<persname><forename type="first">H</forename><surname>Bylund</surname></persname>
+</author>
+<imprint>
+<date type="published" when="1995">1995</date>
+<biblscope unit="page">115</biblscope>
+<pubplace>Uppsala</pubplace>
+</imprint>
+<respstmt>
+<orgname>Swedish University of Agricultural Sciences</orgname>
+</respstmt>
+</monogr>
+<note type="report_type">PhD thesis</note>
+<note type="raw_reference">BYLUND, H. (1995). Eong-term interactions between the autumnal moth and mountain birch: the roles of resources, competitors, natural enemies, and weather. PhD thesis, Swedish University of Agricultural Sciences, 115 pp., Uppsala.</note>
+</biblstruct>
+<biblstruct xml:id="b14">
+<monogr>
+<title level="m" type="main">Tundra Plovers: the Eurasian, Pacific and American Golden Plovers and Grey Plover</title>
+<author>
+<persname><forename type="first">I</forename><surname>Byrkjedal</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<editor>T. &amp; A.D. Poyser</editor>
+<imprint>
+<date type="published" when="1998">1998</date>
+<biblscope unit="page">422</biblscope>
+<pubplace>London</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">BYRKJEDAL, I. &amp; THOMPSON, D.B.A. (1998). Tundra Plovers: the Eurasian, Pacific and American Golden Plovers and Grey Plover. T. &amp; A.D. Poyser, 422 pp., London.</note>
+</biblstruct>
+<biblstruct xml:id="b15">
+<analytic>
+<title level="a" type="main">Population structure and processes of tundra plants and vegetation</title>
+<author>
+<persname><forename type="first">T</forename><forename type="middle">V</forename><surname>Callaghan</surname></persname>
+</author>
+<author>
+<persname><forename type="first">U</forename><surname>Emanuelsson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">The Population Structure of Vegetation</title>
+<editor>
+<persname><forename type="first">J</forename><surname>White</surname></persname>
+</editor>
+<meeting><address><addrline>Dordrecht</addrline></address></meeting>
+<imprint>
+<publisher>Dr. W. Junk Publications</publisher>
+<date type="published" when="1985">1985</date>
+<biblscope from="399" to="439" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">CALLAGHAN, T.V. &amp; EMANUELSSON, U. (1985). Population structure and processes of tundra plants and vegetation. In: The Population Structure of Vegetation (Ed. J. White), Dr. W. Junk Publications, pp. 399- 439, Dordrecht.</note>
+</biblstruct>
+<biblstruct xml:id="b16">
+<analytic>
+<title level="a" type="main">Arctic terrestrial ecosystems and environmental change</title>
+<author>
+<persname><forename type="first">T</forename><forename type="middle">V</forename><surname>Callaghan</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Jonasson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Philosophical Transactions of the Royal Society of London Series A</title>
+<imprint>
+<biblscope unit="volume">352</biblscope>
+<biblscope from="259" to="276" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">CALLAGHAN, T.V. &amp; JONASSON, S. (1995). Arctic terrestrial ecosystems and environmental change. Philosophical Transactions of the Royal Society of London Series A, 352: 259-276.</note>
+</biblstruct>
+<biblstruct xml:id="b17">
+<monogr>
+<title level="m">Arctic and Alpine Biodiversity: Patterns, Causes and Ecosystem Consequences</title>
+<editor>
+<persname><forename type="first">F</forename><forename type="middle">S</forename><surname>Chapín</surname></persname>
+</editor>
+<editor>
+<persname><surname>Ill</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">C</forename><surname>Kôrner</surname></persname>
+</editor>
+<meeting><address><addrline>Berlin</addrline></address></meeting>
+<imprint>
+<publisher>Springer-Verlag</publisher>
+<date type="published" when="1995">1995</date>
+<biblscope unit="page">332</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">CHAPÍN, F.S. Ill &amp; KÔRNER, C. (Eds.) (1995). Arctic and Alpine Biodiversity: Patterns, Causes and Ecosystem Consequences. Springer-Verlag, 332 pp., Berlin.</note>
+</biblstruct>
+<biblstruct xml:id="b18">
+<analytic>
+<title level="a" type="main">On the relation between summer temperature and the distribution of alpine vascular plants in the lowlands of Fennoscandia</title>
+<author>
+<persname><forename type="first">E</forename><surname>Dahl</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oikos</title>
+<imprint>
+<biblscope unit="volume">3</biblscope>
+<biblscope from="22" to="52" unit="page"></biblscope>
+<date type="published" when="1951">1951</date>
+</imprint>
+</monogr>
+<note type="raw_reference">DAHL, E. (1951). On the relation between summer temperature and the distribution of alpine vascular plants in the lowlands of Fennoscandia. Oikos, 3: 22-52.</note>
+</biblstruct>
+<biblstruct xml:id="b19">
+<analytic>
+<title level="a" type="main">History of the Scandinavian alpine flora</title>
+<author>
+<persname><forename type="first">E</forename><surname>Dahl</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Maps of distribution of Norwegian vascular plants</title>
+<editor>
+<persname><forename type="first">O</forename><surname>Gjeerevoll</surname></persname>
+</editor>
+<meeting><address><addrline>Trondheim</addrline></address></meeting>
+<imprint>
+<publisher>Tapir</publisher>
+<date type="published" when="1990">1990</date>
+<biblscope unit="volume">11</biblscope>
+<biblscope from="16" to="21" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">DAHL, E. (1990). History of the Scandinavian alpine flora. In: Maps of distribution of Norwegian vascular plants. 11. Alpine plants (Ed. O. GJEerevoll). Tapir, pp. 16-21, Trondheim.</note>
+</biblstruct>
+<biblstruct xml:id="b20">
+<analytic>
+<title level="a" type="main">Relations between macro-meteorological factors and the distribution of vascukr plants in northern Europe</title>
+<author>
+<persname><forename type="first">E</forename><surname>Dahl</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Univ. Trondheim Vitens. Mus. Rapp. Bot. Ser</title>
+<imprint>
+<biblscope unit="issue">1</biblscope>
+<biblscope from="31" to="59" unit="page"></biblscope>
+<date type="published" when="1992">1992. 1992</date>
+</imprint>
+</monogr>
+<note type="raw_reference">DAHL, E. (1992). Relations between macro-meteorological factors and the distribution of vascukr plants in northern Europe. Univ. Trondheim Vitens. Mus. Rapp. Bot. Ser 1992(1). 31-59.</note>
+</biblstruct>
+<biblstruct xml:id="b21">
+<monogr>
+<author>
+<persname><forename type="first">E</forename><surname>Dahl</surname></persname>
+</author>
+<title level="m">The phytogeography of Northern Europe (British Isles, Fennoscandia and Adjacent Areas)</title>
+<meeting><address><addrline>Cambridge</addrline></address></meeting>
+<imprint>
+<publisher>Cambridge University Press</publisher>
+<date type="published" when="1998">1998</date>
+<biblscope unit="page">297</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">DAHL, E. (1998). The phytogeography of Northern Europe (British Isles, Fennoscandia and Adjacent Areas). Cambridge University Press, 297 pp., Cambridge.</note>
+</biblstruct>
+<biblstruct xml:id="b22">
+<monogr>
+<title level="m" type="main">The Lapland forest damage project: Russian-Finnish cooperative rapport</title>
+<author>
+<persname><forename type="first">J</forename><surname>Derome</surname></persname>
+</author>
+<imprint>
+<date type="published" when="1993">1993</date>
+<biblscope unit="page">111</biblscope>
+<pubplace>Rovaniemi</pubplace>
+</imprint>
+<respstmt>
+<orgname>The Finnish Forest Research Institute</orgname>
+</respstmt>
+</monogr>
+<note type="raw_reference">DEROME, J. (Ed.) (1993). The Lapland forest damage project: Russian-Finnish co- operative rapport. The Finnish Forest Research Institute, 111 pp., Rovaniemi.</note>
+</biblstruct>
+<biblstruct xml:id="b23">
+<analytic>
+<title level="a" type="main">Tephrochronology and late Holocene soil erosion in south Iceland</title>
+<author>
+<persname><forename type="first">A</forename><surname>Dugmore</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><surname>Buckland</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Environmental Change in Iceland: Past and Present</title>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">K</forename><surname>Maizels</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">C</forename><surname>Caseldine</surname></persname>
+</editor>
+<meeting><address><addrline>Dordrect</addrline></address></meeting>
+<imprint>
+<publisher>Kluwer Academic Publishers</publisher>
+<date type="published" when="1991">1991</date>
+<biblscope from="147" to="159" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">DUGMORE, A. &amp; BUCKLAND, P (1991). Tephrochronology and late Holocene soil erosion in south Iceland. In: Environmental Change in Iceland: Past and Present (Eds. J.K. Maizels &amp; C. Caseldine). Kluwer Academic Publishers, pp. 147-159, Dordrect.</note>
+</biblstruct>
+<biblstruct xml:id="b24">
+<monogr>
+<title level="m" type="main">Ecological effects of grazing and trampling on mountain vegetation in northern Sweden</title>
+<author>
+<persname><forename type="first">U</forename><surname>Emanuelsson</surname></persname>
+</author>
+<imprint>
+<date type="published" when="1984">1984</date>
+<publisher>Lund</publisher>
+<biblscope unit="page">157</biblscope>
+</imprint>
+<respstmt>
+<orgname>University of Lund</orgname>
+</respstmt>
+</monogr>
+<note type="report_type">PhD thesis</note>
+<note type="raw_reference">EMANUELSSON, U. (1984). Ecological effects of grazing and trampling on mountain vegetation in northern Sweden. PhD thesis. University of Lund, 157 pp., Lund.</note>
+</biblstruct>
+<biblstruct xml:id="b25">
+<analytic>
+<title level="a" type="main">Human influence on vegetation in the Tornetrask area during the last three centuries</title>
+<author>
+<persname><forename type="first">U</forename><surname>Emanuelsson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ecological Bulletin</title>
+<imprint>
+<biblscope unit="volume">38</biblscope>
+<biblscope from="95" to="111" unit="page"></biblscope>
+<date type="published" when="1987">1987</date>
+</imprint>
+</monogr>
+<note type="raw_reference">EMANUELSSON, U. (1987). Human influence on vegetation in the Tornetrask area during the last three centuries. Ecological Bulletin, 38: 95- 111.</note>
+</biblstruct>
+<biblstruct xml:id="b26">
+<analytic>
+<title level="a" type="main">The composition and dynamics of the passerine bird community in a subalpine birch forest, Swedish Lapland. A 20-year study</title>
+<author>
+<persname><forename type="first">A</forename><surname>Enemar</surname></persname>
+</author>
+<author>
+<persname><forename type="first">L</forename><surname>Nilsson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">B</forename><surname>Sjôstrand</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Annales Zoologici Fennici</title>
+<imprint>
+<biblscope unit="volume">21</biblscope>
+<biblscope unit="page">151</biblscope>
+<date type="published" when="1984">1984</date>
+</imprint>
+</monogr>
+<note type="raw_reference">ENEMAR, A., NILSSON, L. h SJÔSTRAND, B. (1984). The composition and dynamics of the passerine bird community in a subalpine birch forest, Swedish Lapland. A 20-year study. Annales Zoologici Fennici, 21: 321-338. 151</note>
+</biblstruct>
+<biblstruct xml:id="b27">
+<monogr>
+<ptr target="http://pirineos.revistas.csic.esPIRINEOS151-152"></ptr>
+<title level="m">Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España</title>
+<imprint></imprint>
+</monogr>
+<note type="raw_reference">Consejo Superior de Investigaciones Científicas Licencia Creative Commons 3.0 España (by-nc) http://pirineos.revistas.csic.es PIRINEOS 151-152</note>
+</biblstruct>
+<biblstruct xml:id="b28">
+<analytic>
+<title level="a" type="main">Landscape sensitivity and conservation management in the Cairngorm mountains</title>
+<author>
+<persname><forename type="first">J</forename><forename type="middle">E</forename><surname>Gordon</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">V</forename><surname>Haynes</surname></persname>
+</author>
+<author>
+<persname><forename type="first">V</forename><surname>Brazier</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Macdonald</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ambio</title>
+<imprint>
+<biblscope unit="volume">27</biblscope>
+<biblscope from="335" to="344" unit="page"></biblscope>
+<date type="published" when="1998">1998</date>
+</imprint>
+</monogr>
+<note type="raw_reference">GORDON, J.E., THOMPSON, D.B.A., HAYNES, V., BRAZIER, V. &amp; MACDONALD, A. (1998). Landscape sensitivity and conservation management in the Cairngorm mountains. Ambio, 27: 335-344.</note>
+</biblstruct>
+<biblstruct xml:id="b29">
+<monogr>
+<title level="m" type="main">Swedish-Russian Tundra Ecology-Expedition -94</title>
+<editor>GRÔNLUND, E. &amp; MELANDER, O.</editor>
+<imprint>
+<date type="published" when="1995">1995</date>
+<publisher>Swedish Polar Research Secretariat</publisher>
+<biblscope unit="page">462</biblscope>
+<pubplace>Stockholm</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">GRÔNLUND, E. &amp; MELANDER, O. (Eds.) (1995). Swedish-Russian Tundra Ecology-Expedition -94. Swedish Polar Research Secretariat, 462 pp., Stockholm.</note>
+</biblstruct>
+<biblstruct xml:id="b30">
+<analytic>
+<title level="a" type="main">Contribution to the study of the high-mountain ' ecosystems of the northern Urals, USSR</title>
+<author>
+<persname><forename type="first">P</forename><forename type="middle">L</forename><surname>Gorchakovsky</surname></persname>
+</author>
+<author>
+<persname><forename type="first">V</forename><forename type="middle">N</forename><surname>Bolshakov</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Arctic and Alpine Research</title>
+<imprint>
+<biblscope unit="volume">10</biblscope>
+<biblscope from="429" to="431" unit="page"></biblscope>
+<date type="published" when="1978">1978</date>
+</imprint>
+</monogr>
+<note type="raw_reference">GORCHAKOVSKY, PL. &amp; BOLSHAKOV, V.N. (1978). Contribution to the study of the high-mountain ' ecosystems of the northern Urals, USSR. Arctic and Alpine Research, 10: 429-431.</note>
+</biblstruct>
+<biblstruct xml:id="b31">
+<monogr>
+<title level="m" type="main">Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains</title>
+<editor>GUISAN, A., HOLTEN, J.I., SPICHIGER, R. &amp; TESSIER, L.</editor>
+<imprint>
+<date type="published" when="1995">1995</date>
+<publisher>Ville de Genève</publisher>
+<biblscope unit="page">194</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">GUISAN, A., HOLTEN, J.I., SPICHIGER, R. &amp; TESSIER, L. (Eds.) (1995). Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains. Conservatoire et Jardin botaniques de Genève, 194 pp.. Ville de Genève.</note>
+</biblstruct>
+<biblstruct xml:id="b32">
+<analytic>
+<title level="a" type="main">Composition and dynamical status of heathland communities in Iceland in relation to recovery measures</title>
+<author>
+<persname><forename type="first">E</forename><surname>Gunnlaugsdóttir</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Phytogeographica Suecica</title>
+<imprint>
+<biblscope unit="volume">75</biblscope>
+<biblscope from="1" to="84" unit="page"></biblscope>
+<date type="published" when="1985">1985</date>
+</imprint>
+</monogr>
+<note type="raw_reference">GUNNLAUGSDÓTTIR, E. (1985). Composition and dynamical status of heathland communities in Iceland in relation to recovery measures. Acta Phytogeographica Suecica, 75: 1-84.</note>
+</biblstruct>
+<biblstruct xml:id="b33">
+<analytic>
+<title level="a" type="main">The oligotrophic heath vegetation of northern Fennoscandia and its zonation</title>
+<author>
+<persname><forename type="first">M</forename><surname>Haapasaari</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Botánica Fennica</title>
+<imprint>
+<biblscope unit="volume">135</biblscope>
+<biblscope from="1" to="219" unit="page"></biblscope>
+<date type="published" when="1988">1988</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HAAPASAARI, M. (1988). The oligotrophic heath vegetation of northern Fennoscandia and its zonation. Acta Botánica Fennica, 135: 1-219.</note>
+</biblstruct>
+<biblstruct xml:id="b34">
+<analytic>
+<title level="a" type="main">Prédation on competing rodent species: a simple explanation of complex patterns</title>
+<author>
+<persname><forename type="first">I</forename><surname>Hanski</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><surname>Henttonen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Animal Ecology</title>
+<imprint>
+<biblscope unit="volume">65</biblscope>
+<biblscope from="220" to="232" unit="page"></biblscope>
+<date type="published" when="1996">1996</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HANSKI, I. &amp; HENTTONEN, H. (1996). Prédation on competing rodent species: a simple explanation of complex patterns. Journal of Animal Ecology, 65: 220-232.</note>
+</biblstruct>
+<biblstruct xml:id="b35">
+<analytic>
+<title level="a" type="main">Specialist predators, generalist predators, and the microtine rodent cycle</title>
+<author>
+<persname><forename type="first">I</forename><surname>Hanski</surname></persname>
+</author>
+<author>
+<persname><forename type="first">L</forename><surname>Hansson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><surname>Henttonen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Animal Ecology</title>
+<imprint>
+<biblscope unit="volume">60</biblscope>
+<biblscope from="353" to="367" unit="page"></biblscope>
+<date type="published" when="1991">1991</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HANSKI, I., HANSSON, L. &amp; HENTTONEN, H. (1991). Specialist predators, generalist predators, and the microtine rodent cycle. Journal of Animal Ecology, 60: 353-367.</note>
+</biblstruct>
+<biblstruct xml:id="b36">
+<analytic>
+<title level="a" type="main">Population oscillations of boreal rodents: regulation by mustelid predators leads to chaos</title>
+<author>
+<persname><forename type="first">I</forename><surname>Hanski</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><surname>Turchin</surname></persname>
+</author>
+<author>
+<persname><forename type="first">E</forename><surname>Korpimàki</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><surname>Henttonen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Nature</title>
+<imprint>
+<biblscope unit="volume">364</biblscope>
+<biblscope from="232" to="235" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HANSKI, I., TURCHIN, P, KORPIMÀKI, E. &amp; HENTTONEN, H. (1993). Population oscillations of boreal rodents: regulation by mustelid predators leads to chaos. Nature, 364: 232-235.</note>
+</biblstruct>
+<biblstruct xml:id="b37">
+<analytic>
+<title level="a" type="main">Arctic or Alpine -What's the Difference?</title>
+<author>
+<persname><forename type="first">J</forename><forename type="middle">R</forename><surname>Haslett</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Proceedings of the 9th International Colloquium of the European Invertebrate Survey</title>
+<title level="s">WWF Finland Report</title>
+<editor>
+<persname><forename type="first">I</forename><surname>Valovirta</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">P</forename><forename type="middle">T</forename><surname>Harding</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">D</forename><surname>Kime</surname></persname>
+</editor>
+<meeting>the 9th International Colloquium of the European Invertebrate Survey<address><addrline>Helsinki; Helsinki</addrline></address></meeting>
+<imprint>
+<date type="published" when="1993-09">1995. 3-4 September 1993</date>
+<biblscope unit="volume">7</biblscope>
+<biblscope from="124" to="128" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">HASLETT, J.R. (1995). Arctic or Alpine -What's the Difference? In: Proceedings of the 9th International Colloquium of the European Invertebrate Survey, Helsinki, 3-4 September 1993 (Eds. I. Valovirta, PT. Harding &amp; D. Kime), WWF Finland Report, 7, pp. 124-128, Helsinki.</note>
+</biblstruct>
+<biblstruct xml:id="b38">
+<analytic>
+<title level="a" type="main">Foliage phenols and nitrogen in relation to growth, insect damage, and ability to recover after defoliation, in the mountain birch Betula pubescens ssp. tortuosa</title>
+<author>
+<persname><forename type="first">E</forename><surname>Haukioja</surname></persname>
+</author>
+<author>
+<persname><surname>Niemelà</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Siren</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oecologia</title>
+<imprint>
+<biblscope unit="volume">65</biblscope>
+<biblscope from="214" to="222" unit="page"></biblscope>
+<date type="published" when="1985">1985</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HAUKIOJA, E., NIEMELÀ, P &amp; SIREN, S. (1985). Foliage phenols and nitrogen in relation to growth, insect damage, and ability to recover after defoliation, in the mountain birch Betula pubescens ssp. tortuosa. Oecologia, 65: 214-222.</note>
+</biblstruct>
+<biblstruct xml:id="b39">
+<analytic>
+<title level="a" type="main">The autumnal moth in Fennoscandia</title>
+<author>
+<persname><forename type="first">E</forename><surname>Haukioja</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Neuvonen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Hanhimàki</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><surname>Niemelà</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Dynamics of Forest Insect Populations. Patterns, Causes, Implications</title>
+<editor>
+<persname><forename type="first">A</forename><forename type="middle">A</forename><surname>Berryman</surname></persname>
+</editor>
+<meeting><address><addrline>New York</addrline></address></meeting>
+<imprint>
+<publisher>Plenum Press</publisher>
+<date type="published" when="1988">1988</date>
+<biblscope from="163" to="178" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">HAUKIOJA, E., NEUVONEN, S., HANHIMÀKI, S. &amp; NIEMELÀ, P (1988). The autumnal moth in Fennoscandia. In: Dynamics of Forest Insect Populations. Patterns, Causes, Implications (Ed. A.A. Berryman). Plenum Press, pp. 163-178, New York.</note>
+</biblstruct>
+<biblstruct xml:id="b40">
+<analytic>
+<title level="a" type="main">Differential growth responses of Cassiope tetragona, an arctic dwarf-shrub, to environmental perturbations among three contrasting high-and subarctic sites</title>
+<author>
+<persname><forename type="first">M</forename><surname>Havstrôm</surname></persname>
+</author>
+<author>
+<persname><forename type="first">T</forename><forename type="middle">V</forename><surname>Callaghan</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Jonasson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oikos</title>
+<imprint>
+<biblscope unit="volume">66</biblscope>
+<biblscope from="389" to="402" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HAVSTRÔM, M., CALLAGHAN, T.V. &amp; JONASSON, S. (1993). Differential growth responses of Cassiope tetragona, an arctic dwarf-shrub, to environmental perturbations among three contrasting high-and subarctic sites. Oikos, 66: 389-402.</note>
+</biblstruct>
+<biblstruct xml:id="b41">
+<analytic>
+<title level="a" type="main">Carrying capacity of reindeer and moose ranges in relation to forest structure (in Finnish with summary in English)</title>
+<author>
+<persname><forename type="first">T</forename><surname>Helle</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Lapponica Fenniae</title>
+<imprint>
+<biblscope unit="volume">15</biblscope>
+<biblscope from="8" to="18" unit="page"></biblscope>
+<date type="published" when="1989">1989</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HELLE, T. (1989). Carrying capacity of reindeer and moose ranges in relation to forest structure (in Finnish with summary in English). Acta Lapponica Fenniae, 15: 8-18.</note>
+</biblstruct>
+<biblstruct xml:id="b42">
+<analytic>
+<title level="a" type="main">Population dynamics of small rodents in northern Fennoscandia</title>
+<author>
+<persname><forename type="first">H</forename><surname>Henttonen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">I</forename><surname>Hanski</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Chaos in Real Data: the Analysis of Non-linear Dynamics in Short Ecological Time Series</title>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">N</forename><surname>Perry</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">R</forename><forename type="middle">H</forename><surname>Smith</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">L</forename><forename type="middle">P</forename><surname>Woiwod</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">D</forename><surname>Morse</surname></persname>
+</editor>
+<meeting><address><addrline>London</addrline></address></meeting>
+<imprint>
+<publisher>Chapman and Hall</publisher>
+</imprint>
+</monogr>
+<note>in press</note>
+<note type="raw_reference">HENTTONEN, H. &amp; HANSKI, I. (in press). Population dynamics of small rodents in northern Fennoscandia. In: Chaos in Real Data: the Analysis of Non-linear Dynamics in Short Ecological Time Series (Eds. J.N. Perry, R.H. Smith, LP. Woiwod &amp; D. Morse), Chapman and Hall, London.</note>
+</biblstruct>
+<biblstruct xml:id="b43">
+<analytic>
+<title level="a" type="main">Lemming movements</title>
+<author>
+<persname><forename type="first">H</forename><surname>Henttonen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Kaikusalo</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">The Biology of Lemmings</title>
+<editor>
+<persname><forename type="first">N</forename><forename type="middle">C</forename><surname>Stenseth</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">R</forename><forename type="middle">A</forename><surname>Ims</surname></persname>
+</editor>
+<meeting><address><addrline>London</addrline></address></meeting>
+<imprint>
+<publisher>Academic Press</publisher>
+<date type="published" when="1993">1993</date>
+<biblscope from="157" to="186" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">HENTTONEN, H. &amp; KAIKUSALO, A. (1993). Lemming movements. In: The Biology of Lemmings (Eds. N.C. Stenseth &amp; R.A. Ims), Academic Press, pp. 157-186, London.</note>
+</biblstruct>
+<biblstruct xml:id="b44">
+<analytic>
+<title level="a" type="main">Impact of Climatic Change on Natural Ecosystems, with Emphasis on Boreal and Arctic/Alpine Areas</title>
+</analytic>
+<monogr>
+<title level="m">Norwegian Institute for Nature Research (NINA), and the Directorate for Nature Management</title>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">I</forename><surname>Holten</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">G</forename><surname>Paulsen</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">W</forename><forename type="middle">C</forename><surname>Oechel</surname></persname>
+</editor>
+<meeting><address><addrline>Trondheim</addrline></address></meeting>
+<imprint>
+<date type="published" when="1993">1993</date>
+<biblscope unit="page">185</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">HOLTEN, J.I., PAULSEN, G. &amp; OECHEL, W.C. (Eds.) (1993). Impact of Climatic Change on Natural Ecosystems, with Emphasis on Boreal and Arctic/Alpine Areas. Norwegian Institute for Nature Research (NINA), and the Directorate for Nature Management, 185 pp., Trondheim.</note>
+</biblstruct>
+<biblstruct xml:id="b45">
+<analytic>
+<title level="a" type="main">Modelling present and potential future ranges of some European higher plants using climate response surfaces</title>
+<author>
+<persname><forename type="first">B</forename><surname>Huntley</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><forename type="middle">M</forename><surname>Berry</surname></persname>
+</author>
+<author>
+<persname><forename type="first">W</forename><surname>Cramer</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><forename type="middle">P</forename><surname>Mcdonald</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Biogeography</title>
+<imprint>
+<biblscope unit="volume">22</biblscope>
+<biblscope from="967" to="1001" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">HUNTLEY, B., BERRY, PM., CRAMER, W. &amp; MCDONALD, A.P (1995). Modelling present and potential future ranges of some European higher plants using climate response surfaces. Journal of Biogeography, 22: 967-1001.</note>
+</biblstruct>
+<biblstruct xml:id="b46">
+<analytic>
+<title level="a" type="main">Flora of the mountain and plain tundras and open forests of the Urals</title>
+<author>
+<persname><forename type="first">K</forename><forename type="middle">N</forename><surname>Igoshina</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Israel Program for Scientific Translations</title>
+<editor>
+<persname><forename type="first">A</forename><forename type="middle">I</forename><surname>Tolmachev</surname></persname>
+</editor>
+<meeting><address><addrline>Jerusalem</addrline></address></meeting>
+<imprint>
+<date type="published" when="1969">1969</date>
+<biblscope from="182" to="339" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note>Vascular Plants of the Siberian North and the Northern Far East</note>
+<note type="raw_reference">- IGOSHINA, K. N. (1969). Flora of the mountain and plain tundras and open forests of the Urals. In: Vascular Plants of the Siberian North and the Northern Far East (Ed. A.I. Tolmachev), Israel Program for Scientific Translations, pp. 182-339, Jerusalem.</note>
+</biblstruct>
+<biblstruct xml:id="b47">
+<analytic>
+<title level="a" type="main">Geographical gradients of stability in European land bird communities</title>
+<author>
+<persname><forename type="first">O</forename><surname>Jàrvinen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oecologia</title>
+<imprint>
+<biblscope unit="volume">38</biblscope>
+<biblscope from="51" to="69" unit="page"></biblscope>
+<date type="published" when="1979">1979</date>
+</imprint>
+</monogr>
+<note type="raw_reference">JÀRVINEN, O. (1979). Geographical gradients of stability in European land bird communities. Oecologia, 38: 51-69.</note>
+</biblstruct>
+<biblstruct xml:id="b48">
+<analytic>
+<title level="a" type="main">Ecological zoogeography of North European v/aders, or Why do so many waders breed in the North</title>
+<author>
+<persname><forename type="first">O</forename><surname>Jàrvinen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><forename type="middle">A</forename><surname>Vàisànen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oikos</title>
+<imprint>
+<biblscope unit="volume">30</biblscope>
+<biblscope from="496" to="507" unit="page"></biblscope>
+<date type="published" when="1978">1978</date>
+</imprint>
+</monogr>
+<note type="raw_reference">JÀRVINEN, O. &amp; VÀISÀNEN, R.A. (1978). Ecological zoogeography of North European v/aders, or Why do so many waders breed in the North. Oikos, 30: 496-507.</note>
+</biblstruct>
+<biblstruct xml:id="b49">
+<analytic>
+<title level="a" type="main">Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains</title>
+<author>
+<persname><forename type="first">S</forename><surname>Jonasson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Conservatoire et Jardin botaniques de Genève</title>
+<editor>
+<persname><forename type="first">A</forename><surname>Guisan</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">I</forename><surname>Holten</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">R</forename><surname>Spichiger</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">L</forename><surname>Tessier</surname></persname>
+</editor>
+<meeting><address><addrline>Ville de Genève</addrline></address></meeting>
+<imprint>
+<date type="published" when="1995">1995</date>
+<biblscope from="59" to="61" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note>Ecophysiological sensitivity of terrestrial vascular plants to climate change</note>
+<note type="raw_reference">JONASSON, S. (1995). Ecophysiological sensitivity of terrestrial vascular plants to climate change. In: Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains (Eds. A. Guisan, J.I. Holten, R. Spichiger &amp; L. Tessier), Conservatoire et Jardin botaniques de Genève, pp. 59-61, Ville de Genève.</note>
+</biblstruct>
+<biblstruct xml:id="b50">
+<analytic>
+<title level="a" type="main">The arctic fox population in Finnish Lapland during 30 years, 1964-93</title>
+<author>
+<persname><forename type="first">A</forename><surname>Kaikusalo</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Angerbjôrn</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Annales Zoologici Fennici</title>
+<imprint>
+<biblscope unit="volume">32</biblscope>
+<biblscope from="69" to="77" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">KAIKUSALO, A. &amp; ANGERBJÔRN, A. (1995). The arctic fox population in Finnish Lapland during 30 years, 1964-93. Annales Zoologici Fennici, 32: 69-77.</note>
+</biblstruct>
+<biblstruct xml:id="b51">
+<analytic>
+<title level="a" type="main">On the ecocatastrophe of birch forest caused by Oporinia autumnata (Bkh.) and the problem of reforestation</title>
+<author>
+<persname><forename type="first">P</forename><surname>Kallio</surname></persname>
+</author>
+<author>
+<persname><forename type="first">J</forename><surname>Lehtonen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Fennoscandian Tundra Ecosystems</title>
+<editor>
+<persname><forename type="first">F</forename><forename type="middle">E</forename><surname>Wielgolaski</surname></persname>
+</editor>
+<meeting><address><addrline>Berlin</addrline></address></meeting>
+<imprint>
+<publisher>Springer-Verlag</publisher>
+<date type="published" when="1975">1975</date>
+<biblscope unit="volume">2</biblscope>
+<biblscope from="175" to="180" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">KALLIO, P &amp; LEHTONEN, J. (1975). On the ecocatastrophe of birch forest caused by Oporinia autumnata (Bkh.) and the problem of reforestation. In: Fennoscandian Tundra Ecosystems 2 (Ed. F.E. Wielgolaski), Springer-Verlag, pp. 175-180, Berlin.</note>
+</biblstruct>
+<biblstruct xml:id="b52">
+<analytic>
+<title level="a" type="main">Plant ecology in the subarctic Swedish Lapland</title>
+</analytic>
+<monogr>
+<title level="j">Ecological Bulletins</title>
+<editor>
+<persname><forename type="first">P</forename><forename type="middle">S</forename><surname>Karlsson</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">T</forename><forename type="middle">V</forename><surname>Callaghan</surname></persname>
+</editor>
+<imprint>
+<biblscope unit="volume">45</biblscope>
+<biblscope from="151" to="152" unit="page"></biblscope>
+<date type="published" when="1996">1996</date>
+</imprint>
+</monogr>
+<note>PIRINEOS</note>
+<note type="raw_reference">KARLSSON, PS. &amp; CALLAGHAN, T.V. (Eds.) (1996). Plant ecology in the subarctic Swedish Lapland. Ecological Bulletins, 45: 1-227. PIRINEOS 151-152</note>
+</biblstruct>
+<biblstruct xml:id="b53">
+<analytic>
+<title level="a" type="main">Phytophagous insects of birch fohage in northernmost woodlands of Europe and North America</title>
+<author>
+<persname><forename type="first">S</forename><surname>Koponen</surname></persname>
+</author>
+<author>
+<persname><surname>Kumpula</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Tree-line ecology Proceedings of the second international tree-line conference</title>
+<editor>
+<persname><forename type="first">P</forename><surname>Morisset</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">S</forename><surname>Payette</surname></persname>
+</editor>
+<meeting><address><addrline>Kuujuarapik, Northern Quebec</addrline></address></meeting>
+<imprint>
+<date type="published" when="1983">1983. 1998</date>
+<biblscope unit="volume">47</biblscope>
+<biblscope from="269" to="277" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note>Collection Nordican</note>
+<note type="raw_reference">KOPONEN, S. (1983). Phytophagous insects of birch fohage in northernmost woodlands of Europe and North America. In: Tree-line ecology Proceedings of the second international tree-line conference, Kuujuarapik, Northern Quebec (Eds. P. Morisset &amp; S. Payette). Collection Nordican, 47: 165-176. KUMPULA; ., COLPAERT, A. &amp; NIEMINEN, M. (1998). Reproduction and productivity of semidomesticated reindeer in northern Finland. Canadian Journal of Zoology, 76: 269-277.</note>
+</biblstruct>
+<biblstruct xml:id="b54">
+<monogr>
+<author>
+<persname><forename type="first">A</forename><surname>Land A</surname></persname>
+</author>
+<author>
+<persname><forename type="first">M</forename><surname>Linden</surname></persname>
+</author>
+<author>
+<persname><forename type="first">I</forename><surname>Kojola</surname></persname>
+</author>
+<title level="m">Action plan for the conservation of wolverines {Guio guio) in Europe</title>
+<imprint>
+<date type="published" when="1999">1999</date>
+</imprint>
+</monogr>
+<note>Unpublished manuscript</note>
+<note type="raw_reference">LAND A, A., LINDEN, M. &amp; KOJOLA, I. (1999). Action plan for the conservation of wolverines {Guio guio) in Europe. Unpublished manuscript.</note>
+</biblstruct>
+<biblstruct xml:id="b55">
+<analytic>
+<title level="a" type="main">On the recovery of mountain birch after Epirrita damage in Finnish Lapland, with a particular emphasis on reindeer grazing</title>
+<author>
+<persname><forename type="first">J</forename><surname>Lehtonen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><forename type="middle">K</forename><surname>Heikkinen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ecoscience</title>
+<imprint>
+<biblscope unit="volume">2</biblscope>
+<biblscope from="349" to="356" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">LEHTONEN, J. &amp; HEIKKINEN, R.K. (1995). On the recovery of mountain birch after Epirrita damage in Finnish Lapland, with a particular emphasis on reindeer grazing. Ecoscience, 2: 349-356.</note>
+</biblstruct>
+<biblstruct xml:id="b56">
+<analytic>
+<title level="a" type="main">Quaternary depositional episodes. Western Spitsbergen, Norway: aminostratigrapgy and glacial history</title>
+<author>
+<persname><forename type="first">G</forename><forename type="middle">H</forename><surname>Miller</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Arctic and Alpine Research</title>
+<imprint>
+<biblscope unit="volume">14</biblscope>
+<biblscope from="321" to="340" unit="page"></biblscope>
+<date type="published" when="1982">1982</date>
+</imprint>
+</monogr>
+<note type="raw_reference">MILLER, G.H. (1982). Quaternary depositional episodes. Western Spitsbergen, Norway: aminostratigrapgy and glacial history. Arctic and Alpine Research, 14: 321-340.</note>
+</biblstruct>
+<biblstruct xml:id="b57">
+<analytic>
+<title level="a" type="main">Lemming grazing on snow-bed vegetation during a population peak, northern Norway</title>
+<author>
+<persname><forename type="first">J</forename><surname>Moen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><forename type="middle">A</forename><surname>Lundberg</surname></persname>
+</author>
+<author>
+<persname><forename type="first">L</forename><surname>Oksanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Arctic and Alpine Research</title>
+<imprint>
+<biblscope unit="volume">25</biblscope>
+<biblscope from="130" to="135" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">MOEN, J., LUNDBERG, PA. &amp; OKSANEN, L. (1993). Lemming grazing on snow-bed vegetation during a population peak, northern Norway. Arctic and Alpine Research, 25: 130-135.</note>
+</biblstruct>
+<biblstruct xml:id="b58">
+<analytic>
+<title level="a" type="main">Threatened animals and plants of the Nordic countries (in Swedish with summary in English)</title>
+<author>
+<persname><surname>Nordiska Ministerrádet</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">TemaNord</title>
+<imprint>
+<biblscope unit="page">142</biblscope>
+<date type="published" when="1995">1995. 1995</date>
+<publisher>Nordisk Ministerrad</publisher>
+<pubplace>Copenhagen</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">NORDISKA MINISTERRÁDET (1995). Threatened animals and plants of the Nordic countries (in Swedish with summary in English). TemaNord, 1995:520. Nordisk Ministerrad, 142 pp., Copenhagen.</note>
+</biblstruct>
+<biblstruct xml:id="b59">
+<analytic>
+<title level="a" type="main">Lichens are most sensitive (in Finnish)</title>
+<author>
+<persname><forename type="first">J</forename><surname>Oksanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Kuolan saastepaastot Lapin metsien rasitteena</title>
+<editor>
+<persname><forename type="first">E</forename><surname>Tikkanen</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">)</forename></persname>
+</editor>
+<editor>
+<persname><forename type="first">Gummerus</forename></persname>
+</editor>
+<meeting><address><addrline>Jyvaskyla</addrline></address></meeting>
+<imprint>
+<date type="published" when="1995">1995</date>
+<biblscope from="103" to="119" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">OKSANEN, J. (1995). Lichens are most sensitive (in Finnish). In: Kuolan saastepaastot Lapin metsien rasitteena (Ed. E. Tikkanen), Gummerus, pp. 103- 119, Jyvaskyla.</note>
+</biblstruct>
+<biblstruct xml:id="b60">
+<analytic>
+<title level="a" type="main">Exploitation ecosystems in seasonal environments</title>
+<author>
+<persname><forename type="first">L</forename><surname>Oksanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oikos</title>
+<imprint>
+<biblscope unit="volume">57</biblscope>
+<biblscope from="14" to="24" unit="page"></biblscope>
+<date type="published" when="1990">1990</date>
+</imprint>
+</monogr>
+<note type="raw_reference">OKSANEN, L. (1990). Exploitation ecosystems in seasonal environments. Oikos, 57: 14-24.</note>
+</biblstruct>
+<biblstruct xml:id="b61">
+<analytic>
+<title level="a" type="main">Timberline patterns in northernmost Fennoscandia</title>
+<author>
+<persname><forename type="first">L</forename><surname>Oksanen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">J</forename><surname>Moen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">T</forename><surname>Helle</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Botánica Fennica</title>
+<imprint>
+<biblscope unit="volume">153</biblscope>
+<biblscope from="93" to="105" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">OKSANEN, L., MOEN, J. &amp; HELLE, T. (1995). Timberline patterns in northernmost Fennoscandia. Acta Botánica Fennica, 153: 93-105.</note>
+</biblstruct>
+<biblstruct xml:id="b62">
+<analytic>
+<title level="a" type="main">Long-term micro tine dynamics in north Fennoscandian tundra: the vole cycle and the lemming chaos</title>
+<author>
+<persname><forename type="first">L</forename><surname>Oksanen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">T</forename><surname>Oksanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ecography</title>
+<imprint>
+<biblscope unit="volume">15</biblscope>
+<biblscope from="226" to="236" unit="page"></biblscope>
+<date type="published" when="1992">1992</date>
+</imprint>
+</monogr>
+<note type="raw_reference">OKSANEN, L. &amp; OKSANEN, T. (1992). Long-term micro tine dynamics in north Fennoscandian tundra: the vole cycle and the lemming chaos. Ecography, 15: 226-236.</note>
+</biblstruct>
+<biblstruct xml:id="b63">
+<analytic>
+<title level="a" type="main">Topographic, altitudinal and regional patterns in continental and suboceanic heath vegetation of northern Fennoscandia</title>
+<author>
+<persname><forename type="first">L</forename><surname>Oksanen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><surname>Virtanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Botánica Fennica</title>
+<imprint>
+<biblscope unit="volume">153</biblscope>
+<biblscope from="1" to="80" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">OKSANEN, L. &amp; VIRTANEN, R. (1995). Topographic, altitudinal and regional patterns in continental and suboceanic heath vegetation of northern Fennoscandia. Acta Botánica Fennica, 153: 1-80.</note>
+</biblstruct>
+<biblstruct xml:id="b64">
+<analytic>
+<title level="a" type="main">Biological Methods for use in Monitoring the Arctic</title>
+<author>
+<persname><forename type="first">K</forename><forename type="middle">V</forename><surname>Olsen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">TemaNord</title>
+<imprint>
+<biblscope unit="volume">604</biblscope>
+<biblscope from="1" to="159" unit="page"></biblscope>
+<date type="published" when="1995">1995. 1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">OLSEN, K.V. (Ed.) (1995). Biological Methods for use in Monitoring the Arctic. TemaNord, 1995:604: 1-159.</note>
+</biblstruct>
+<biblstruct xml:id="b65">
+<analytic>
+<author>
+<persname><forename type="first">E</forename><surname>Pulliainen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">L</forename><surname>Saari</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><forename type="middle">S</forename><surname>Tunkkari</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">The Dotterel, a bird of the Varriotunturi fell (in Finnish with summary in English)</title>
+<title level="s">Oulun yliopisto</title>
+<meeting><address><addrline>Oulu</addrline></address></meeting>
+<imprint>
+<date type="published" when="1992">1992</date>
+<biblscope unit="volume">40</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">PULLIAINEN, E., SAARI, L. &amp; TUNKKARI, PS. (1992). The Dotterel, a bird of the Varriotunturi fell (in Finnish with summary in English). Oulun yliopisto, 40 pp., Oulu.</note>
+</biblstruct>
+<biblstruct xml:id="b66">
+<monogr>
+<title level="m" type="main">Upland grasslands and heaths. A Nature Conservation Review</title>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">A</forename><surname>Ratcliffe</surname></persname>
+</author>
+<editor>D. Ratcliffe</editor>
+<imprint>
+<date type="published" when="1977">1977</date>
+<publisher>Cambridge University Press</publisher>
+<biblscope unit="volume">1</biblscope>
+<biblscope from="288" to="329" unit="page"></biblscope>
+<pubplace>Cambridge</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">RATCLIFFE, D.A. (1977). Upland grasslands and heaths. A Nature Conservation Review (Vol. 1) (Ed. D. Ratcliffe), Cambridge University Press, pp. 288-329. Cambridge.</note>
+</biblstruct>
+<biblstruct xml:id="b67">
+<analytic>
+<title level="a" type="main">The British uplands: their ecological character and international significance</title>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">A</forename><surname>Ratcliffe</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Ecological Change in the Uplands</title>
+<editor>
+<persname><forename type="first">M</forename><forename type="middle">B</forename><surname>Usher</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</editor>
+<meeting><address><addrline>Oxford</addrline></address></meeting>
+<imprint>
+<publisher>Blackwell Scientific Publications</publisher>
+<date type="published" when="1988">1988</date>
+<biblscope from="9" to="36" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">RATCLIFFE, D.A. &amp; THOMPSON, D.B.A. (1988). The British uplands: their ecological character and international significance. In: Ecological Change in the Uplands (Eds. M.B. Usher &amp; D.B.A. Thompson), Blackwell Scientific Publications, pp. 9-36, Oxford.</note>
+</biblstruct>
+<biblstruct xml:id="b68">
+<analytic>
+<title level="a" type="main">Density fluctuation as a modifier of individuals and populations in Epirrita autumnata</title>
+<author>
+<persname><forename type="first">K</forename><surname>Ruohomàki</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Report from the Department of Biology</title>
+<imprint>
+<biblscope unit="volume">29</biblscope>
+<biblscope from="1" to="21" unit="page"></biblscope>
+<date type="published" when="1991">1991</date>
+</imprint>
+<respstmt>
+<orgname>University of Turku</orgname>
+</respstmt>
+</monogr>
+<note type="report_type">PhD thesis</note>
+<note type="raw_reference">RUOHOMÀKI, K. (1991). Density fluctuation as a modifier of individuals and populations in Epirrita autumnata. PhD thesis. Report from the Department of Biology, University of Turku, 29: 1-21.</note>
+</biblstruct>
+<biblstruct xml:id="b69">
+<analytic>
+<title level="a" type="main">Density and performance of Epirrita autumnata (Lepidoptera: Geometridae) along three air pollution gradients in northern Europe</title>
+<author>
+<persname><forename type="first">K</forename><surname>Ruohomàki</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><surname>Kaitaniemi</surname></persname>
+</author>
+<author>
+<persname><forename type="first">M</forename><surname>Kozlov</surname></persname>
+</author>
+<author>
+<persname><forename type="first">T</forename><surname>Tammaru</surname></persname>
+</author>
+<author>
+<persname><forename type="first">E</forename><surname>Haukioja</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Applied Ecology</title>
+<imprint>
+<biblscope unit="volume">33</biblscope>
+<biblscope from="773" to="785" unit="page"></biblscope>
+<date type="published" when="1996">1996</date>
+</imprint>
+</monogr>
+<note type="raw_reference">RUOHOMÀKI, K., KAITANIEMI, P, KOZLOV, M., TAMMARU, T. &amp; HAUKIOJA, E. (1996). Density and performance of Epirrita autumnata (Lepidoptera: Geometridae) along three air pollution gradients in northern Europe. Journal of Applied Ecology, 33; 773-785.</note>
+</biblstruct>
+<biblstruct xml:id="b70">
+<analytic>
+<title level="a" type="main">Population trends of the Dotterel Charadrius morinellus in Finland during the past 150 years</title>
+<author>
+<persname><forename type="first">L</forename><surname>Saari</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ornis Fennica</title>
+<imprint>
+<biblscope unit="volume">72</biblscope>
+<biblscope from="29" to="36" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">SAARI, L. (1995). Population trends of the Dotterel Charadrius morinellus in Finland during the past 150 years. Ornis Fennica, 72: 29-36.</note>
+</biblstruct>
+<biblstruct xml:id="b71">
+<analytic>
+<title level="a" type="main">Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains</title>
+<author>
+<persname><forename type="first">N</forename><forename type="middle">R</forename><surname>Siiuthum</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Conservatoire et Jardin botaniques de Genève</title>
+<editor>
+<persname><forename type="first">A</forename><surname>Guisan</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">J</forename><forename type="middle">I</forename><surname>Holten</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">R</forename><surname>Spichiger</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">L</forename><surname>Tessier</surname></persname>
+</editor>
+<imprint>
+<publisher>Ville de Genève</publisher>
+<date type="published" when="1995">1995</date>
+<biblscope from="45" to="49" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note>Climate change impact on hydrology and cryology</note>
+<note type="raw_reference">SiiUTHUM, N.R. (1995). Climate change impact on hydrology and cryology. In: Potential Ecological Impacts of Climate Change in the Alps and Fennoscandian Mountains (Eds. A. Guisan, J.I. Holten, R. Spichiger &amp; L. Tessier), Conservatoire et Jardin botaniques de Genève, pp. 45-4:9, Ville de Genève.</note>
+</biblstruct>
+<biblstruct xml:id="b72">
+<analytic>
+<title level="a" type="main">A comparative ecological study of Norwegian mountain plants in relation to possible future climatic change</title>
+<author>
+<persname><forename type="first">M</forename><surname>S^tersdal</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><forename type="middle">J B</forename><surname>Birks</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Biogeography</title>
+<imprint>
+<biblscope unit="volume">24</biblscope>
+<biblscope from="127" to="152" unit="page"></biblscope>
+<date type="published" when="1997">1997</date>
+</imprint>
+</monogr>
+<note type="raw_reference">S^TERSDAL, M. &amp; BIRKS, H.J.B. (1997). A comparative ecological study of Norwegian mountain plants in relation to possible future climatic change. Journal of Biogeography, 24: 127-152.</note>
+</biblstruct>
+<biblstruct xml:id="b73">
+<analytic>
+<title level="a" type="main">Predicting changes in Fennoscandian vascular-plant species richness as a result of future climatic change</title>
+<author>
+<persname><forename type="first">M</forename><surname>S^tersdal</surname></persname>
+</author>
+<author>
+<persname><forename type="first">H</forename><forename type="middle">J B</forename><surname>Birks</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><forename type="middle">M</forename><surname>Pelgar</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Biogeography</title>
+<imprint>
+<biblscope unit="volume">25</biblscope>
+<biblscope from="111" to="122" unit="page"></biblscope>
+<date type="published" when="1998">1998</date>
+</imprint>
+</monogr>
+<note type="raw_reference">S^TERSDAL, M., BIRKS, H.J.B. &amp; PELGAR, S.M. (1998). Predicting changes in Fennoscandian vascular-plant species richness as a result of future climatic change. Journal of Biogeography, 25: 111-122.</note>
+</biblstruct>
+<biblstruct xml:id="b74">
+<analytic>
+<title level="a" type="main">The State of the Natural Heritage</title>
+<author>
+<persname><surname>Scottish</surname></persname>
+</author>
+<author>
+<persname><surname>Heritage</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Scottish Natural Heritage</title>
+<imprint>
+<publisher>Battleby</publisher>
+<date type="published" when="1995">1995</date>
+<biblscope unit="page">183</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">SCOTTISH NATURAL HERITAGE (1995). The State of the Natural Heritage. Scottish Natural Heritage, 183 pp., Battleby.</note>
+</biblstruct>
+<biblstruct xml:id="b75">
+<analytic>
+<title level="a" type="main">The Caledonian Mountains, Northern Europe, and their changing ecosystems</title>
+<author>
+<persname><forename type="first">M</forename><surname>Sonesson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">U</forename><surname>Molau</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Pirineos</title>
+<imprint>
+<biblscope unit="volume">151</biblscope>
+<biblscope unit="issue">152</biblscope>
+<biblscope from="111" to="113" unit="page"></biblscope>
+<date type="published" when="1998">1998</date>
+</imprint>
+</monogr>
+<note type="raw_reference">SONESSON, M. &amp; MOLAU, U. (1998). The Caledonian Mountains, Northern Europe, and their changing ecosystems. Pirineos, 151-152: 111-13Ó.</note>
+</biblstruct>
+<biblstruct xml:id="b76">
+<analytic>
+<title level="a" type="main">Studien liber die generative und vegetative Vermehrung der Samenpflanzen in der alpinen Vegetation Petsamo-Lapplands. 11 Spezieller Teil</title>
+<author>
+<persname><forename type="first">N</forename><surname>Sôyrinki</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Annales Botanici Societatis Zoologicae-Botanicae Fennicae Vanamo</title>
+<imprint>
+<biblscope unit="volume">14</biblscope>
+<biblscope from="1" to="404" unit="page"></biblscope>
+<date type="published" when="1939">1939</date>
+</imprint>
+</monogr>
+<note type="raw_reference">SÔYRINKI, N. (1939). Studien liber die generative und vegetative Vermehrung der Samenpflanzen in der alpinen Vegetation Petsamo- Lapplands. 11 Spezieller Teil. Annales Botanici Societatis Zoologicae-Botanicae Fennicae Vanamo, 14: 1-404.</note>
+</biblstruct>
+<biblstruct xml:id="b77">
+<analytic>
+<title level="a" type="main">Predators and small rodent cycle: an analysis of a 79-year time series of small rodent population fluctuations</title>
+<author>
+<persname><forename type="first">H</forename><surname>Steen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">N</forename><forename type="middle">G</forename><surname>Yoccoz</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><forename type="middle">A</forename><surname>Ims</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Oikos</title>
+<imprint>
+<biblscope unit="volume">59</biblscope>
+<biblscope from="115" to="120" unit="page"></biblscope>
+<date type="published" when="1990">1990</date>
+</imprint>
+</monogr>
+<note type="raw_reference">STEEN, H., YOCCOZ, N.G. &amp; IMS, R.A. (1990). Predators and small rodent cycle: an analysis of a 79-year time series of small rodent population fluctuations. Oikos, 59: 115-120.</note>
+</biblstruct>
+<biblstruct xml:id="b78">
+<monogr>
+<title level="m" type="main">T/ze Biology of Eemmings</title>
+<editor>STENSETH, N.C. &amp; IMS, R.A.</editor>
+<imprint>
+<date type="published" when="1993">1993</date>
+<publisher>PIRINEOS</publisher>
+<biblscope from="151" to="152" unit="page"></biblscope>
+<pubplace>London</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">STENSETH, N.C. &amp; IMS, R.A. (Eds.) (1993). T/ze Biology of Eemmings. Academic Press, 683 pp., London. PIRINEOS 151-152</note>
+</biblstruct>
+<biblstruct xml:id="b79">
+<analytic>
+<title level="a" type="main">Structure and dynamics of an alpine bird community, a 20-year study</title>
+<author>
+<persname><forename type="first">S</forename><surname>Svensson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">U</forename><forename type="middle">T</forename><surname>Carlsson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">G</forename><surname>Liljedahl</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Annales Zoologici Fennici</title>
+<imprint>
+<biblscope unit="volume">21</biblscope>
+<biblscope from="339" to="350" unit="page"></biblscope>
+<date type="published" when="1984">1984</date>
+</imprint>
+</monogr>
+<note type="raw_reference">SVENSSON, S., CARLSSON, U.T. &amp; LILJEDAHL, G. (1984). Structure and dynamics of an alpine bird community, a 20-year study. Annales Zoologici Fennici, 21: 339-350.</note>
+</biblstruct>
+<biblstruct xml:id="b80">
+<analytic>
+<title level="a" type="main">The outbreaks of Oporinia autumnata Bkh. and Operophthera spp. (Lep., Geometridae) in the Scandinavian mountain chain and northern Finland 1862-1968</title>
+<author>
+<persname><forename type="first">O</forename><surname>Tenow</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Zoologiska Bidragjran Uppsala</title>
+<imprint>
+<biblscope unit="volume">2</biblscope>
+<biblscope from="1" to="107" unit="page"></biblscope>
+<date type="published" when="1972">1972</date>
+</imprint>
+</monogr>
+<note>Suppl.</note>
+<note type="raw_reference">TENOW, O. (1972). The outbreaks of Oporinia autumnata Bkh. and Operophthera spp. (Lep., Geometridae) in the Scandinavian mountain chain and northern Finland 1862-1968. Zoologiska Bidragjran Uppsala, Suppl. 2: 1-107.</note>
+</biblstruct>
+<biblstruct xml:id="b81">
+<analytic>
+<title level="a" type="main">l-9-75-)..-Topographical.,.dependence of an outbreak of Oporinia autumnata Bkh. (Lep., Geometridae) in a mountain birch forest in northern Sweden</title>
+<author>
+<persname><surname>Tenow</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Zoon</title>
+<imprint>
+<biblscope unit="volume">3</biblscope>
+<biblscope from="85" to="110" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">TENOW, .0..(.l-9-75-)..-Topographical.,.dependence of an outbreak of Oporinia autumnata Bkh. (Lep., Geometridae) in a mountain birch forest in northern Sweden. Zoon, 3: 85-110.</note>
+</biblstruct>
+<biblstruct xml:id="b82">
+<analytic>
+<title level="a" type="main">Hazards to a mountain birch forest -Abisko in perspective</title>
+<author>
+<persname><forename type="first">O</forename><surname>Tenow</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Ecological Bulletins</title>
+<imprint>
+<biblscope unit="volume">45</biblscope>
+<biblscope from="104" to="114" unit="page"></biblscope>
+<date type="published" when="1996">1996</date>
+</imprint>
+</monogr>
+<note type="raw_reference">TENOW, O. (1996). Hazards to a mountain birch forest -Abisko in perspective. Ecological Bulletins, 45: 104-114.</note>
+</biblstruct>
+<biblstruct xml:id="b83">
+<analytic>
+<title level="a" type="main">Biodiversity in montane Britain: habitat variation, vegetation diversity and some objectives for conservation</title>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">A</forename><surname>Brown</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Biodiversity and Conservation</title>
+<imprint>
+<biblscope unit="volume">1</biblscope>
+<biblscope from="179" to="208" unit="page"></biblscope>
+<date type="published" when="1992">1992</date>
+</imprint>
+</monogr>
+<note type="raw_reference">THOMPSON, D.B.A. &amp; BROWN, A. (1992). Biodiversity in montane Britain: habitat variation, vegetation diversity and some objectives for conservation. Biodiversity and Conservation, 1: 179-208.</note>
+</biblstruct>
+<biblstruct xml:id="b84">
+<analytic>
+<title level="a" type="main">Habitat conservation in Scotland: a review of progress and some proposals for action</title>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><surname>Horsfield</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Botanical Journal of Scotland</title>
+<imprint>
+<biblscope unit="volume">49</biblscope>
+<biblscope from="503" to="518" unit="page"></biblscope>
+<date type="published" when="1997">1997</date>
+</imprint>
+</monogr>
+<note type="raw_reference">THOMPSON, D.B.A. &amp; HORSFIELD, D. (1997). Habitat conservation in Scotland: a review of progress and some proposals for action. Botanical Journal of Scotland, 49: 503-518.</note>
+</biblstruct>
+<biblstruct xml:id="b85">
+<analytic>
+<title level="a" type="main">Research on mountain birds and their habitats</title>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">B A</forename><surname>Thompson</surname></persname>
+</author>
+<author>
+<persname><forename type="first">D</forename><forename type="middle">P</forename><surname>Whitfield</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Scottish Birds</title>
+<imprint>
+<biblscope unit="volume">17</biblscope>
+<biblscope from="1" to="8" unit="page"></biblscope>
+<date type="published" when="1993">1993</date>
+</imprint>
+</monogr>
+<note type="raw_reference">THOMPSON, D.B.A. &amp; WHITFIELD, D.P (1993). Research on mountain birds and their habitats. Scottish Birds, 17: 1-8.</note>
+</biblstruct>
+<biblstruct xml:id="b86">
+<analytic>
+<title level="a" type="main">Tundra ecosystems of Iceland</title>
+<author>
+<persname><forename type="first">T</forename><forename type="middle">E</forename><surname>Thórhallsdóttir</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Ecosystems of the World, 3, Polar and Alpine Tundra</title>
+<editor>
+<persname><forename type="first">F</forename><forename type="middle">E</forename><surname>Wielgolaski</surname></persname>
+</editor>
+<meeting><address><addrline>Amsterdam</addrline></address></meeting>
+<imprint>
+<publisher>Elsevier</publisher>
+<date type="published" when="1997">1997</date>
+<biblscope from="85" to="96" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">THÓRHALLSDÓTTIR, T.E. (1997). Tundra ecosystems of Iceland. In: Ecosystems of the World, 3, Polar and Alpine Tundra (Ed. F.E. Wielgolaski), Elsevier, pp. 85-96, Amsterdam.</note>
+</biblstruct>
+<biblstruct xml:id="b87">
+<analytic>
+<title level="a" type="main">Kola Peninsula Pollutants and Forest Ecosystems in Lapland</title>
+</analytic>
+<monogr>
+<title level="j">Gummerus</title>
+<editor>
+<persname><forename type="first">E</forename><surname>Tikkanen</surname></persname>
+</editor>
+<editor>
+<persname><forename type="first">I</forename><surname>Niemelà</surname></persname>
+</editor>
+<imprint>
+<biblscope unit="volume">82</biblscope>
+<date type="published" when="1995">1995</date>
+<pubplace>Jyvaskyla</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">TIKKANEN, E. &amp; NIEMELÀ, I. (Eds.) (1995). Kola Peninsula Pollutants and Forest Ecosystems in Lapland. Gummerus, 82 pp., Jyvaskyla.</note>
+</biblstruct>
+<biblstruct xml:id="b88">
+<analytic>
+<title level="a" type="main">Habitats for Birds in Europe: a Conservation Strategy for the Wider Environment</title>
+<author>
+<persname><forename type="first">M</forename><forename type="middle">G</forename><surname>Tucker</surname></persname>
+</author>
+<author>
+<persname><forename type="first">M</forename><forename type="middle">I</forename><surname>Evans</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">BirdLife International</title>
+<imprint>
+<biblscope unit="volume">6</biblscope>
+<biblscope unit="page">464</biblscope>
+<date type="published" when="1997">1997</date>
+<pubplace>Cambridge</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">TUCKER, M.G. &amp; EVANS, M.I. (1997). Habitats for Birds in Europe: a Conservation Strategy for the Wider Environment. BirdLife International (BirdLife Conservation Series No. 6), 464 pp., Cambridge.</note>
+</biblstruct>
+<biblstruct xml:id="b89">
+<analytic>
+<title level="a" type="main">Distribution, Numbers and Population Changes of Finnish Breeding Birds</title>
+<author>
+<persname><forename type="first">R</forename><forename type="middle">A</forename><surname>Vàisànen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">E</forename><surname>Lammi</surname></persname>
+</author>
+<author>
+<persname><forename type="first">P</forename><surname>Koskimies</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Finnish with summary in English)</title>
+<editor>
+<persname><surname>Ota Va</surname></persname>
+</editor>
+<meeting><address><addrline>Helsinki</addrline></address></meeting>
+<imprint>
+<date type="published" when="1998">1998</date>
+<biblscope unit="volume">567</biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">VÀISÀNEN, R.A.; LAMMI, E. &amp; KOSKIMIES, P (1998). Distribution, Numbers and Population Changes of Finnish Breeding Birds (in Finnish with summary in English), Ota va, 567 pp., Helsinki.</note>
+</biblstruct>
+<biblstruct xml:id="b90">
+<analytic>
+<title level="a" type="main">Vegetation of the study sites (in Finnish)</title>
+<author>
+<persname><forename type="first">H</forename><surname>Vàre</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><surname>Ohtonen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="m">Kuolan Saastepaastot Lapin Metsien Rasitteena</title>
+<editor>
+<persname><forename type="first">E</forename><surname>Tikkanen</surname></persname>
+</editor>
+<meeting><address><addrline>Gummerus; Jyvaskyla</addrline></address></meeting>
+<imprint>
+<date type="published" when="1995">1995</date>
+<biblscope from="15" to="16" unit="page"></biblscope>
+</imprint>
+</monogr>
+<note type="raw_reference">VÀRE, H. &amp; OHTONEN, R. (1995). Vegetation of the study sites (in Finnish). In: Kuolan Saastepaastot Lapin Metsien Rasitteena (Ed. E. Tikkanen), Gummerus, pp. 15-16, Jyvaskyla.</note>
+</biblstruct>
+<biblstruct xml:id="b91">
+<analytic>
+<title level="a" type="main">Effects of reindeer grazing on understorey vegetation in dry Pinus sylvestris forests</title>
+<author>
+<persname><forename type="first">H</forename><surname>Vàre</surname></persname>
+</author>
+<author>
+<persname><forename type="first">R</forename><surname>Ohtonen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">J</forename><surname>Oksanen</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Journal of Vegetation Science</title>
+<imprint>
+<biblscope unit="volume">6</biblscope>
+<biblscope from="523" to="530" unit="page"></biblscope>
+<date type="published" when="1995">1995</date>
+</imprint>
+</monogr>
+<note type="raw_reference">VÀRE, H., OHTONEN, R. &amp; OKSANEN, J. (1995). Effects of reindeer grazing on understorey vegetation in dry Pinus sylvestris forests. Journal of Vegetation Science, 6: 523-530.</note>
+</biblstruct>
+<biblstruct xml:id="b92">
+<analytic>
+<title level="a" type="main">Middle oroarctic vegetation in Finland and middle-northern arctic vegetation on Svalbard</title>
+<author>
+<persname><forename type="first">R</forename><surname>Virtanen</surname></persname>
+</author>
+<author>
+<persname><forename type="first">S</forename><surname>Eurola</surname></persname>
+</author>
+</analytic>
+<monogr>
+<title level="j">Acta Phytogeographica Suecica</title>
+<imprint>
+<biblscope unit="volume">82</biblscope>
+<biblscope from="1" to="63" unit="page"></biblscope>
+<date type="published" when="1997">1997</date>
+</imprint>
+</monogr>
+<note type="raw_reference">VIRTANEN, R. &amp; EUROLA, S. (1997). Middle oroarctic vegetation in Finland and middle-northern arctic vegetation on Svalbard. Acta Phytogeographica Suecica, 82:1-63.</note>
+</biblstruct>
+<biblstruct xml:id="b93">
+<monogr>
+<title level="m" type="main">Fennoscandian tundra ecosystems. Part 2. Animals and Systems Analysis</title>
+<author>
+<persname><forename type="first">F</forename><forename type="middle">E</forename><surname>Wielgolaski</surname></persname>
+</author>
+<imprint>
+<date type="published" when="1975">1975</date>
+<publisher>Springer-Verlag</publisher>
+<biblscope unit="page">337</biblscope>
+<pubplace>Berlin</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">WIELGOLASKI, F.E. (Ed.) (1975). Fennoscandian tundra ecosystems. Part 2. Animals and Systems Analysis. Springer-Verlag, 337 pp., Berlin.</note>
+</biblstruct>
+<biblstruct xml:id="b94">
+<monogr>
+<title level="m" type="main">Fennoscandian tundra. In: Ecosystems of the World, 3, Polar and Alpine Tundra</title>
+<author>
+<persname><forename type="first">F</forename><forename type="middle">E</forename><surname>Wielgolaski</surname></persname>
+</author>
+<editor>F.E. Wielgolaski</editor>
+<imprint>
+<date type="published" when="1997">1997</date>
+<publisher>Elsevier</publisher>
+<biblscope from="27" to="83" unit="page"></biblscope>
+<pubplace>Amsterdam</pubplace>
+</imprint>
+</monogr>
+<note type="raw_reference">WIELGOLASKI, F.E. (1997). Fennoscandian tundra. In: Ecosystems of the World, 3, Polar and Alpine Tundra (Ed. F.E. Wielgolaski), Elsevier, pp. 27-83, Amsterdam.</note>
+</biblstruct>
+</listbibl>
+</div>
+</back>
+</text>
+</tei>
+</body></html>

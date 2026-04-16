@@ -1,0 +1,1736 @@
+{
+  "id": "https://openalex.org/W176565291",
+  "doi": "https://doi.org/10.3989/pirineos.1998.v151-152.123",
+  "title": "Current research trends in mountain biodiversity in NW Europe",
+  "display_name": "Current research trends in mountain biodiversity in NW Europe",
+  "relevance_score": 264.4609,
+  "publication_year": 1998,
+  "publication_date": "1998-12-30",
+  "ids": {
+    "openalex": "https://openalex.org/W176565291",
+    "doi": "https://doi.org/10.3989/pirineos.1998.v151-152.123",
+    "mag": "176565291"
+  },
+  "language": "fr",
+  "primary_location": {
+    "id": "doi:10.3989/pirineos.1998.v151-152.123",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3989/pirineos.1998.v151-152.123",
+    "pdf_url": "https://pirineos.revistas.csic.es/index.php/pirineos/article/download/123/123/122",
+    "source": {
+      "id": "https://openalex.org/S4210208355",
+      "display_name": "Pirineos",
+      "issn_l": "0373-2568",
+      "issn": [
+        "0373-2568",
+        "1988-4281"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "host_organization": "https://openalex.org/P4310321139",
+      "host_organization_name": "Spanish National Research Council",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310321139"
+      ],
+      "host_organization_lineage_names": [
+        "Spanish National Research Council"
+      ],
+      "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Pirineos",
+    "raw_type": "journal-article"
+  },
+  "type": "article",
+  "indexed_in": [
+    "crossref",
+    "doaj"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://pirineos.revistas.csic.es/index.php/pirineos/article/download/123/123/122",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5108501324",
+        "display_name": "Risto A. Väisänen",
+        "orcid": null
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1338124936",
+          "display_name": "American Museum of Natural History",
+          "ror": "https://ror.org/03thb3e06",
+          "country_code": "US",
+          "type": "archive",
+          "lineage": [
+            "https://openalex.org/I1338124936"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": true,
+      "raw_author_name": "Risto A. Väisänen",
+      "raw_affiliation_strings": [
+        "Zoological Museum, Finnish Museum of Natural History. University of Helsinki"
+      ],
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Zoological Museum, Finnish Museum of Natural History. University of Helsinki",
+          "institution_ids": [
+            "https://openalex.org/I1338124936"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+    "https://openalex.org/A5108501324"
+  ],
+  "corresponding_institution_ids": [
+    "https://openalex.org/I1338124936"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": true,
+  "cited_by_count": 6,
+  "citation_normalized_percentile": {
+    "value": 0.02022548,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+    "min": 89,
+    "max": 94
+  },
+  "biblio": {
+    "volume": "151-152",
+    "issue": null,
+    "first_page": "131",
+    "last_page": "156"
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T12618",
+    "display_name": "Botany and Plant Ecology Studies",
+    "score": 0.9987000226974487,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T12618",
+      "display_name": "Botany and Plant Ecology Studies",
+      "score": 0.9987000226974487,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1110",
+        "display_name": "Plant Science"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/11",
+        "display_name": "Agricultural and Biological Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10005",
+      "display_name": "Ecology and Vegetation Dynamics Studies",
+      "score": 0.9894999861717224,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2309",
+        "display_name": "Nature and Landscape Conservation"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10895",
+      "display_name": "Species Distribution and Climate Change",
+      "score": 0.9884999990463257,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2302",
+        "display_name": "Ecological Modeling"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/23",
+        "display_name": "Environmental Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/biodiversity",
+      "display_name": "Biodiversity",
+      "score": 0.6635173559188843
+    },
+    {
+      "id": "https://openalex.org/keywords/geography",
+      "display_name": "Geography",
+      "score": 0.5749623775482178
+    },
+    {
+      "id": "https://openalex.org/keywords/current",
+      "display_name": "Current (fluid)",
+      "score": 0.5016050338745117
+    },
+    {
+      "id": "https://openalex.org/keywords/environmental-protection",
+      "display_name": "Environmental protection",
+      "score": 0.3911774456501007
+    },
+    {
+      "id": "https://openalex.org/keywords/physical-geography",
+      "display_name": "Physical geography",
+      "score": 0.355627179145813
+    },
+    {
+      "id": "https://openalex.org/keywords/geology",
+      "display_name": "Geology",
+      "score": 0.271114706993103
+    },
+    {
+      "id": "https://openalex.org/keywords/ecology",
+      "display_name": "Ecology",
+      "score": 0.13662505149841309
+    },
+    {
+      "id": "https://openalex.org/keywords/oceanography",
+      "display_name": "Oceanography",
+      "score": 0.10451793670654297
+    },
+    {
+      "id": "https://openalex.org/keywords/biology",
+      "display_name": "Biology",
+      "score": 0.06929218769073486
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C130217890",
+      "wikidata": "https://www.wikidata.org/wiki/Q47041",
+      "display_name": "Biodiversity",
+      "level": 2,
+      "score": 0.6635173559188843
+    },
+    {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.5749623775482178
+    },
+    {
+      "id": "https://openalex.org/C148043351",
+      "wikidata": "https://www.wikidata.org/wiki/Q4456944",
+      "display_name": "Current (fluid)",
+      "level": 2,
+      "score": 0.5016050338745117
+    },
+    {
+      "id": "https://openalex.org/C526734887",
+      "wikidata": "https://www.wikidata.org/wiki/Q832237",
+      "display_name": "Environmental protection",
+      "level": 1,
+      "score": 0.3911774456501007
+    },
+    {
+      "id": "https://openalex.org/C100970517",
+      "wikidata": "https://www.wikidata.org/wiki/Q52107",
+      "display_name": "Physical geography",
+      "level": 1,
+      "score": 0.355627179145813
+    },
+    {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.271114706993103
+    },
+    {
+      "id": "https://openalex.org/C18903297",
+      "wikidata": "https://www.wikidata.org/wiki/Q7150",
+      "display_name": "Ecology",
+      "level": 1,
+      "score": 0.13662505149841309
+    },
+    {
+      "id": "https://openalex.org/C111368507",
+      "wikidata": "https://www.wikidata.org/wiki/Q43518",
+      "display_name": "Oceanography",
+      "level": 1,
+      "score": 0.10451793670654297
+    },
+    {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.06929218769073486
+    }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+    {
+      "id": "doi:10.3989/pirineos.1998.v151-152.123",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3989/pirineos.1998.v151-152.123",
+      "pdf_url": "https://pirineos.revistas.csic.es/index.php/pirineos/article/download/123/123/122",
+      "source": {
+        "id": "https://openalex.org/S4210208355",
+        "display_name": "Pirineos",
+        "issn_l": "0373-2568",
+        "issn": [
+          "0373-2568",
+          "1988-4281"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": true,
+        "host_organization": "https://openalex.org/P4310321139",
+        "host_organization_name": "Spanish National Research Council",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310321139"
+        ],
+        "host_organization_lineage_names": [
+          "Spanish National Research Council"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Pirineos",
+      "raw_type": "journal-article"
+    },
+    {
+      "id": "pmh:oai:doaj.org/article:f503b6129edf481e889b9c37e8e2c2b1",
+      "is_oa": true,
+      "landing_page_url": "https://doaj.org/article/f503b6129edf481e889b9c37e8e2c2b1",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S112646816",
+        "display_name": "SHILAP Revista de lepidopterología",
+        "issn_l": "0300-5267",
+        "issn": [
+          "0300-5267",
+          "2340-4078"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": false,
+        "host_organization": null,
+        "host_organization_name": null,
+        "host_organization_lineage": [],
+        "host_organization_lineage_names": [],
+        "type": "journal"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Pirineos: Revista de Ecología de Montaña, Vol 151-152, Pp 131-156 (1998)",
+      "raw_type": "article"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.3989/pirineos.1998.v151-152.123",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3989/pirineos.1998.v151-152.123",
+    "pdf_url": "https://pirineos.revistas.csic.es/index.php/pirineos/article/download/123/123/122",
+    "source": {
+      "id": "https://openalex.org/S4210208355",
+      "display_name": "Pirineos",
+      "issn_l": "0373-2568",
+      "issn": [
+        "0373-2568",
+        "1988-4281"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "host_organization": "https://openalex.org/P4310321139",
+      "host_organization_name": "Spanish National Research Council",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310321139"
+      ],
+      "host_organization_lineage_names": [
+        "Spanish National Research Council"
+      ],
+      "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Pirineos",
+    "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+    {
+      "id": "https://metadata.un.org/sdg/15",
+      "score": 0.6700000166893005,
+      "display_name": "Life in Land"
+    }
+  ],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320322427",
+      "display_name": "Nordisk Ministerråd",
+      "ror": "https://ror.org/05htmcq63"
+    },
+    {
+      "id": "https://openalex.org/F4320334857",
+      "display_name": "Consejo Superior de Investigaciones Científicas",
+      "ror": "https://ror.org/02gfc7t72"
+    }
+  ],
+  "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W176565291.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W176565291.grobid-xml"
+  },
+  "referenced_works_count": 71,
+  "referenced_works": [
+    "https://openalex.org/W26137713",
+    "https://openalex.org/W104402648",
+    "https://openalex.org/W111207190",
+    "https://openalex.org/W126288422",
+    "https://openalex.org/W234008036",
+    "https://openalex.org/W242094245",
+    "https://openalex.org/W574049548",
+    "https://openalex.org/W585803024",
+    "https://openalex.org/W596233022",
+    "https://openalex.org/W623170834",
+    "https://openalex.org/W624656530",
+    "https://openalex.org/W647271422",
+    "https://openalex.org/W923181889",
+    "https://openalex.org/W1505668384",
+    "https://openalex.org/W1608637334",
+    "https://openalex.org/W1965868683",
+    "https://openalex.org/W1971855793",
+    "https://openalex.org/W1972891940",
+    "https://openalex.org/W1978403304",
+    "https://openalex.org/W1984300547",
+    "https://openalex.org/W2005066592",
+    "https://openalex.org/W2014578566",
+    "https://openalex.org/W2022016388",
+    "https://openalex.org/W2032683892",
+    "https://openalex.org/W2053392835",
+    "https://openalex.org/W2055054977",
+    "https://openalex.org/W2070894223",
+    "https://openalex.org/W2076540256",
+    "https://openalex.org/W2088549973",
+    "https://openalex.org/W2116394409",
+    "https://openalex.org/W2119270523",
+    "https://openalex.org/W2150088255",
+    "https://openalex.org/W2159390313",
+    "https://openalex.org/W2166067343",
+    "https://openalex.org/W2262083631",
+    "https://openalex.org/W2292314847",
+    "https://openalex.org/W2313857113",
+    "https://openalex.org/W2316592903",
+    "https://openalex.org/W2326647155",
+    "https://openalex.org/W2329109447",
+    "https://openalex.org/W2329214847",
+    "https://openalex.org/W2331094996",
+    "https://openalex.org/W2331251539",
+    "https://openalex.org/W2332420630",
+    "https://openalex.org/W2337001220",
+    "https://openalex.org/W2483078131",
+    "https://openalex.org/W2507638775",
+    "https://openalex.org/W2514715339",
+    "https://openalex.org/W2520525571",
+    "https://openalex.org/W2536248584",
+    "https://openalex.org/W2543785626",
+    "https://openalex.org/W2777009042",
+    "https://openalex.org/W2796737165",
+    "https://openalex.org/W2797469298",
+    "https://openalex.org/W2799024083",
+    "https://openalex.org/W2799945986",
+    "https://openalex.org/W2884189053",
+    "https://openalex.org/W2941599768",
+    "https://openalex.org/W2978610403",
+    "https://openalex.org/W3047149976",
+    "https://openalex.org/W4285719527",
+    "https://openalex.org/W4296395384",
+    "https://openalex.org/W4301884298",
+    "https://openalex.org/W4403177710",
+    "https://openalex.org/W6601021473",
+    "https://openalex.org/W6604230216",
+    "https://openalex.org/W6621133034",
+    "https://openalex.org/W6703526309",
+    "https://openalex.org/W7042247137",
+    "https://openalex.org/W7048663484",
+    "https://openalex.org/W7053058012"
+  ],
+  "related_works": [
+    "https://openalex.org/W2748952813",
+    "https://openalex.org/W1571418947",
+    "https://openalex.org/W4248048022",
+    "https://openalex.org/W4230344035",
+    "https://openalex.org/W4320517258",
+    "https://openalex.org/W2352375785",
+    "https://openalex.org/W1964518132",
+    "https://openalex.org/W1564502473",
+    "https://openalex.org/W2467209196",
+    "https://openalex.org/W1991174116"
+  ],
+  "abstract_inverted_index": {
+    "[fr]": [
+      0
+    ],
+    "On": [
+      1,
+      72
+    ],
+    "présente": [
+      2
+    ],
+    "une": [
+      3
+    ],
+    "synthèse": [
+      4
+    ],
+    "de": [
+      5,
+      12,
+      14,
+      25,
+      29,
+      47,
+      56,
+      62,
+      76,
+      79,
+      91,
+      110,
+      114,
+      168,
+      192,
+      199,
+      203,
+      217,
+      233,
+      243,
+      247,
+      255,
+      260,
+      271,
+      302,
+      304,
+      316,
+      323,
+      329,
+      331,
+      347,
+      366,
+      376,
+      379,
+      387,
+      395,
+      401,
+      418,
+      427,
+      446,
+      456,
+      459,
+      464,
+      475,
+      490,
+      495,
+      508,
+      514,
+      525,
+      534,
+      540,
+      543
+    ],
+    "la": [
+      6,
+      15,
+      26,
+      30,
+      48,
+      52,
+      80,
+      120,
+      132,
+      139,
+      149,
+      162,
+      211,
+      218,
+      224,
+      253,
+      256,
+      272,
+      283,
+      317,
+      342,
+      345,
+      373,
+      407,
+      416,
+      431,
+      476,
+      500,
+      506,
+      512,
+      515,
+      538,
+      541,
+      552
+    ],
+    "recherche": [
+      7,
+      225,
+      284
+    ],
+    "actuelle": [
+      8
+    ],
+    "dans": [
+      9,
+      88,
+      119,
+      265
+    ],
+    "les": [
+      10,
+      60,
+      100,
+      145,
+      170,
+      176,
+      228
+    ],
+    "régions": [
+      11
+    ],
+    "montagne": [
+      13,
+      261
+    ],
+    "Scandinavie,": [
+      16
+    ],
+    "l'Islande": [
+      17
+    ],
+    "et": [
+      18,
+      38,
+      84,
+      137,
+      152,
+      156,
+      235
+    ],
+    "l'Ecosse,": [
+      19
+    ],
+    "centrée": [
+      20
+    ],
+    "sur": [
+      21,
+      51,
+      99,
+      131,
+      138,
+      161,
+      175,
+      227
+    ],
+    "quatre": [
+      22
+    ],
+    "sujets": [
+      23,
+      117
+    ],
+    "autour": [
+      24
+    ],
+    "biodiversité": [
+      27,
+      254
+    ],
+    "(science": [
+      28
+    ],
+    "végétation,": [
+      31
+    ],
+    "herbivores": [
+      32,
+      105
+    ],
+    "principaux,": [
+      33
+    ],
+    "études": [
+      34,
+      98,
+      171,
+      205
+    ],
+    "à": [
+      35,
+      172,
+      178,
+      183
+    ],
+    "long": [
+      36,
+      173
+    ],
+    "terme": [
+      37,
+      174
+    ],
+    "zones": [
+      39,
+      90,
+      248,
+      275
+    ],
+    "protégées).": [
+      40
+    ],
+    "Les": [
+      41,
+      116,
+      258
+    ],
+    "résultats": [
+      42
+    ],
+    "récents": [
+      43
+    ],
+    "d'importance": [
+      44
+    ],
+    "en": [
+      45,
+      299,
+      313,
+      371,
+      398,
+      406,
+      430,
+      531
+    ],
+    "science": [
+      46
+    ],
+    "végétation": [
+      49
+    ],
+    "portent": [
+      50
+    ],
+    "classification": [
+      53
+    ],
+    "des": [
+      54,
+      64,
+      67,
+      86,
+      97,
+      103,
+      112,
+      129,
+      134,
+      159,
+      185,
+      197,
+      238,
+      274
+    ],
+    "habitats": [
+      55,
+      113,
+      259
+    ],
+    "montagne,": [
+      57
+    ],
+    "qui,": [
+      58
+    ],
+    "avec": [
+      59
+    ],
+    "cartes": [
+      61
+    ],
+    "répartition": [
+      63
+    ],
+    "espèces,": [
+      65
+    ],
+    "offrent": [
+      66
+    ],
+    "nouvelles": [
+      68
+    ],
+    "possibilités": [
+      69
+    ],
+    "pour": [
+      70,
+      209,
+      241,
+      252,
+      282
+    ],
+    "l'analyse.": [
+      71
+    ],
+    "a": [
+      73,
+      437,
+      499
+    ],
+    "fortement": [
+      74
+    ],
+    "besoin": [
+      75,
+      286
+    ],
+    "généralisations": [
+      77
+    ],
+    "tirées": [
+      78
+    ],
+    "comparaison": [
+      81
+    ],
+    "entre": [
+      82,
+      148,
+      350,
+      415
+    ],
+    "l'écologie": [
+      83
+    ],
+    "l'écophysiologie": [
+      85
+    ],
+    "plantes": [
+      87
+    ],
+    "différentes": [
+      89
+    ],
+    "montagne.": [
+      92,
+      115,
+      200,
+      257
+    ],
+    "Il": [
+      93,
+      164
+    ],
+    "nous": [
+      94,
+      165
+    ],
+    "manque": [
+      95
+    ],
+    "aux": [
+      96
+    ],
+    "impacts": [
+      101
+    ],
+    "écologiques": [
+      102,
+      147
+    ],
+    "principaux": [
+      104
+    ],
+    "étant": [
+      106
+    ],
+    "donné": [
+      107
+    ],
+    "l'alarmant": [
+      108
+    ],
+    "taux": [
+      109
+    ],
+    "dégradation": [
+      111
+    ],
+    "soulignés": [
+      118
+    ],
+    "Scandinavie": [
+      121
+    ],
+    "du": [
+      122,
+      127,
+      141,
+      231,
+      267
+    ],
+    "Nord": [
+      123
+    ],
+    "touchent": [
+      124
+    ],
+    "(1)": [
+      125,
+      210,
+      390
+    ],
+    "l'effet": [
+      126,
+      158
+    ],
+    "surpâturage": [
+      128
+    ],
+    "rennes": [
+      130
+    ],
+    "couverture": [
+      133
+    ],
+    "liquens": [
+      135
+    ],
+    "foliacés": [
+      136
+    ],
+    "régénération": [
+      140
+    ],
+    "bouleau": [
+      142
+    ],
+    "nain,": [
+      143
+    ],
+    "(2)": [
+      144,
+      223,
+      411
+    ],
+    "interactions": [
+      146
+    ],
+    "mite": [
+      150
+    ],
+    "d'automne": [
+      151
+    ],
+    "ce": [
+      153
+    ],
+    "même": [
+      154
+    ],
+    "bouleau,": [
+      155
+    ],
+    "(3)": [
+      157,
+      236,
+      424
+    ],
+    "rongeurs": [
+      160
+    ],
+    "végétation.": [
+      163
+    ],
+    "semble": [
+      166
+    ],
+    "indispensable": [
+      167,
+      434
+    ],
+    "réaliser": [
+      169
+    ],
+    "processus": [
+      177
+    ],
+    "faible": [
+      179
+    ],
+    "vitesse;": [
+      180
+    ],
+    "elles": [
+      181
+    ],
+    "conduiront": [
+      182
+    ],
+    "saisir": [
+      184
+    ],
+    "événements": [
+      186
+    ],
+    "rares": [
+      187
+    ],
+    "mais": [
+      188
+    ],
+    "importants,": [
+      189
+    ],
+    "cela": [
+      190
+    ],
+    "permettra": [
+      191
+    ],
+    "mieux": [
+      193
+    ],
+    "comprendre": [
+      194
+    ],
+    "le": [
+      195
+    ],
+    "fonctionnement": [
+      196
+    ],
+    "écosystèmes": [
+      198
+    ],
+    "Des": [
+      201
+    ],
+    "exemples": [
+      202
+    ],
+    "telles": [
+      204
+    ],
+    "sont": [
+      206,
+      262
+    ],
+    "ici": [
+      207
+    ],
+    "présentés": [
+      208
+    ],
+    "mousse": [
+      212
+    ],
+    "Racomitrium": [
+      213,
+      471
+    ],
+    "lanuginosum": [
+      214,
+      472
+    ],
+    "comme": [
+      215
+    ],
+    "indicateur": [
+      216
+    ],
+    "pollution": [
+      219
+    ],
+    "aérienne": [
+      220
+    ],
+    "par": [
+      221
+    ],
+    "l'azote,": [
+      222
+    ],
+    "basée": [
+      226
+    ],
+    "oscillations": [
+      229
+    ],
+    "périodiques": [
+      230
+    ],
+    "nombre": [
+      232
+    ],
+    "campagnols,": [
+      234
+    ],
+    "l'utilisation": [
+      237
+    ],
+    "oiseaux": [
+      239
+    ],
+    "nicheurs": [
+      240
+    ],
+    "l'évaluation": [
+      242,
+      270
+    ],
+    "l'environnement.": [
+      244
+    ],
+    "La": [
+      245
+    ],
+    "conservation": [
+      246
+    ],
+    "appropriées": [
+      249
+    ],
+    "est": [
+      250
+    ],
+    "importante": [
+      251,
+      505
+    ],
+    "largement": [
+      263
+    ],
+    "protégés": [
+      264
+    ],
+    "l'Europe": [
+      266
+    ],
+    "Nord.": [
+      268
+    ],
+    "Cependant,": [
+      269
+    ],
+    "représentativité": [
+      273
+    ],
+    "actuellement": [
+      276
+    ],
+    "protégées": [
+      277
+    ],
+    "ainsi": [
+      278
+    ],
+    "que": [
+      279,
+      296,
+      319,
+      522
+    ],
+    "leur": [
+      280
+    ],
+    "usage": [
+      281
+    ],
+    "auraient": [
+      285
+    ],
+    "d'une": [
+      287
+    ],
+    "coordination": [
+      288
+    ],
+    "internationale.": [
+      289
+    ],
+    "[es]": [
+      290
+    ],
+    "Sintetizamos": [
+      291
+    ],
+    "aquí": [
+      292
+    ],
+    "las": [
+      293,
+      300,
+      332,
+      348,
+      412,
+      485,
+      496
+    ],
+    "investigaciones": [
+      294,
+      483
+    ],
+    "actuales": [
+      295
+    ],
+    "se": [
+      297,
+      527
+    ],
+    "desarrollan": [
+      298
+    ],
+    "zonas": [
+      301,
+      545
+    ],
+    "montaña": [
+      303,
+      526
+    ],
+    "Escandinavia,": [
+      305
+    ],
+    "Islandia": [
+      306
+    ],
+    "y": [
+      307,
+      344,
+      354,
+      405,
+      420,
+      423,
+      452,
+      492,
+      547
+    ],
+    "Escocia.": [
+      308
+    ],
+    "Recientemente,": [
+      309
+    ],
+    "los": [
+      310,
+      321,
+      327,
+      364,
+      367,
+      377,
+      396,
+      402,
+      428,
+      457,
+      523
+    ],
+    "avances": [
+      311
+    ],
+    "destacados": [
+      312
+    ],
+    "el": [
+      314,
+      385,
+      391,
+      421,
+      425,
+      444,
+      454,
+      469,
+      532
+    ],
+    "estudio": [
+      315
+    ],
+    "vegetación": [
+      318
+    ],
+    "clasifican": [
+      320
+    ],
+    "hábitats": [
+      322,
+      378,
+      524
+    ],
+    "montaña,": [
+      324
+    ],
+    "junto": [
+      325
+    ],
+    "con": [
+      326,
+      443
+    ],
+    "mapas": [
+      328
+    ],
+    "distribución": [
+      330
+    ],
+    "especies,": [
+      333
+    ],
+    "permiten": [
+      334
+    ],
+    "nuevos": [
+      335,
+      361
+    ],
+    "enfoques": [
+      336
+    ],
+    "científicos.": [
+      337
+    ],
+    "Se": [
+      338
+    ],
+    "hace": [
+      339
+    ],
+    "necesario": [
+      340
+    ],
+    "comparar": [
+      341
+    ],
+    "ecología": [
+      343
+    ],
+    "ecofisiología": [
+      346
+    ],
+    "plantas": [
+      349
+    ],
+    "diferentes": [
+      351
+    ],
+    "áreas": [
+      352,
+      510
+    ],
+    "montañosas": [
+      353
+    ],
+    "luego": [
+      355
+    ],
+    "extraer": [
+      356
+    ],
+    "generalizaciones.": [
+      357
+    ],
+    "Igualmente": [
+      358
+    ],
+    "resultan": [
+      359
+    ],
+    "urgentes": [
+      360
+    ],
+    "estudios": [
+      362,
+      436,
+      466
+    ],
+    "sobre": [
+      363,
+      440,
+      484
+    ],
+    "impactos": [
+      365
+    ],
+    "herbívoros": [
+      368
+    ],
+    "principales,": [
+      369
+    ],
+    "teniendo": [
+      370
+    ],
+    "cuenta": [
+      372
+    ],
+    "rápida": [
+      374
+    ],
+    "degradación": [
+      375
+    ],
+    "montaña.": [
+      380,
+      460,
+      516
+    ],
+    "Los": [
+      381
+    ],
+    "temas": [
+      382
+    ],
+    "tratados": [
+      383
+    ],
+    "para": [
+      384,
+      511,
+      551
+    ],
+    "N": [
+      386,
+      533
+    ],
+    "Escandinavia": [
+      388
+    ],
+    "son": [
+      389
+    ],
+    "efecto": [
+      392,
+      426
+    ],
+    "del": [
+      393,
+      409,
+      478,
+      488
+    ],
+    "sobrepastoreo": [
+      394
+    ],
+    "renos": [
+      397
+    ],
+    "la,": [
+      399
+    ],
+    "cobertura": [
+      400
+    ],
+    "líquenes": [
+      403
+    ],
+    "foliáceos": [
+      404
+    ],
+    "regeneración": [
+      408
+    ],
+    "abedul,": [
+      410,
+      422
+    ],
+    "interacciones": [
+      413
+    ],
+    "ecológicas": [
+      414
+    ],
+    "polilla": [
+      417
+    ],
+    "otoño": [
+      419
+    ],
+    "roedores": [
+      429
+    ],
+    "vegetación.": [
+      432
+    ],
+    "Parece": [
+      433
+    ],
+    "desarrollar": [
+      435
+    ],
+    "largo": [
+      438
+    ],
+    "plazo": [
+      439
+    ],
+    "procesos": [
+      441
+    ],
+    "lentos": [
+      442
+    ],
+    "fin": [
+      445
+    ],
+    "aprehender": [
+      447
+    ],
+    "fenómenos": [
+      448
+    ],
+    "raros": [
+      449
+    ],
+    "pero": [
+      450
+    ],
+    "importantes": [
+      451
+    ],
+    "atisbar": [
+      453
+    ],
+    "funcionamiento": [
+      455
+    ],
+    "ecosistemas": [
+      458
+    ],
+    "Comentamos": [
+      461
+    ],
+    "algunos": [
+      462
+    ],
+    "ejemplos": [
+      463
+    ],
+    "tales": [
+      465
+    ],
+    "para:": [
+      467
+    ],
+    "1)": [
+      468
+    ],
+    "musgo": [
+      470
+    ],
+    "como": [
+      473
+    ],
+    "indicador": [
+      474
+    ],
+    "contaminación": [
+      477
+    ],
+    "aire": [
+      479
+    ],
+    "por": [
+      480
+    ],
+    "nitrógeno;": [
+      481
+    ],
+    "2)": [
+      482
+    ],
+    "oscilaciones": [
+      486
+    ],
+    "periódicas": [
+      487
+    ],
+    "número": [
+      489
+    ],
+    "topillos,": [
+      491
+    ],
+    "3)": [
+      493
+    ],
+    "aplicación": [
+      494
+    ],
+    "aves": [
+      497
+    ],
+    "nidificantes": [
+      498
+    ],
+    "evaluación": [
+      501,
+      539
+    ],
+    "ambiental.": [
+      502
+    ],
+    "Es": [
+      503
+    ],
+    "muy": [
+      504
+    ],
+    "conservación": [
+      507
+    ],
+    "determinadas": [
+      509
+    ],
+    "biodiversidad": [
+      513
+    ],
+    "En": [
+      517
+    ],
+    "este": [
+      518
+    ],
+    "sentido,": [
+      519
+    ],
+    "cabe": [
+      520
+    ],
+    "considerar": [
+      521
+    ],
+    "han": [
+      528
+    ],
+    "conservado": [
+      529
+    ],
+    "ampliamente": [
+      530
+    ],
+    "Europa.": [
+      535
+    ],
+    "Sin": [
+      536
+    ],
+    "embargo,": [
+      537
+    ],
+    "representatividad": [
+      542
+    ],
+    "esas": [
+      544
+    ],
+    "protegidas": [
+      546
+    ],
+    "su": [
+      548
+    ],
+    "consiguiente": [
+      549
+    ],
+    "uso": [
+      550
+    ],
+    "investigación": [
+      553
+    ],
+    "necesita": [
+      554
+    ],
+    "una": [
+      555
+    ],
+    "coordinación": [
+      556
+    ],
+    "internacional.": [
+      557
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2015,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 1
+    }
+  ],
+  "updated_date": "2025-11-06T03:46:38.306776",
+  "created_date": "2025-10-10T00:00:00"
+}
